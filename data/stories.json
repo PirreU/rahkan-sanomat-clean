@@ -1,5 +1,89 @@
 [
   {
+    "headline": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+    "headline_fi": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+    "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+    "source": "Euronews",
+    "pub": "2026-11-28 23:42"
+  },
+  {
+    "headline": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+    "headline_fi": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+    "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-28 22:39"
+  },
+  {
+    "headline": "France and seven other countries call for Palestinian elections in early 2027",
+    "headline_fi": "France and seven other countries call for Palestinian elections in early 2027",
+    "link": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+    "source": "France 24",
+    "pub": "2026-11-28 22:04"
+  },
+  {
+    "headline": "Demonstrators in Austria, France and Italy rally to end violence against women",
+    "headline_fi": "Demonstrators in Austria, France and Italy rally to end violence against women",
+    "link": "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women",
+    "source": "Euronews",
+    "pub": "2026-11-28 21:59"
+  },
+  {
+    "headline": "UK pensions department confirms cyberattack",
+    "headline_fi": "UK pensions department confirms cyberattack",
+    "link": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-28 21:16"
+  },
+  {
+    "headline": "‘Pacman’ of the French Presidential Race",
+    "headline_fi": "‘Pacman’ of the French Presidential Race",
+    "link": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race",
+    "source": "France 24",
+    "pub": "2026-11-28 21:11"
+  },
+  {
+    "headline": "Ukraine restricts reporting on impact of Russian strikes",
+    "headline_fi": "Ukraine restricts reporting on impact of Russian strikes",
+    "link": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+    "source": "France 24",
+    "pub": "2026-11-28 20:18"
+  },
+  {
+    "headline": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+    "headline_fi": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+    "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+    "source": "Euronews",
+    "pub": "2026-11-28 20:02"
+  },
+  {
+    "headline": "Argentina loses bid to stop Falklands oil project, vows to continue",
+    "headline_fi": "Argentina loses bid to stop Falklands oil project, vows to continue",
+    "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-28 19:28"
+  },
+  {
+    "headline": "Albania’s Independence Day rocked by violent protests over corruption",
+    "headline_fi": "Albania’s Independence Day rocked by violent protests over corruption",
+    "link": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-28 19:23"
+  },
+  {
+    "headline": "Latest news bulletin | November 28th, 2026 – Evening",
+    "headline_fi": "Latest news bulletin | November 28th, 2026 – Evening",
+    "link": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-evening",
+    "source": "Euronews",
+    "pub": "2026-11-28 19:00"
+  },
+  {
+    "headline": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+    "headline_fi": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+    "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+    "source": "France 24",
+    "pub": "2026-11-28 18:52"
+  },
+  {
     "headline": "Albania: Clashes erupt at anti-government protest in Tirana",
     "headline_fi": "Albania: Clashes erupt at anti-government protest in Tirana",
     "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf",
@@ -105,8 +189,8 @@
     "pub": "2026-11-28 15:32"
   },
   {
-    "headline": "Albania: Protesters call for PM resignation amid clashs",
-    "headline_fi": "Albania: Protesters call for PM resignation amid clashs",
+    "headline": "Albania: Protesters call for PM resignation amid clashes",
+    "headline_fi": "Albania: Protesters call for PM resignation amid clashes",
     "link": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs",
     "source": "Euronews",
     "pub": "2026-11-28 15:25"
@@ -273,13 +357,6 @@
     "pub": "2026-11-28 12:34"
   },
   {
-    "headline": "Immigration, a key issue in Sunday's Spanish snap election",
-    "headline_fi": "Immigration, a key issue in Sunday's Spanish snap election",
-    "link": "https://www.france24.com/en/immigration-a-key-issue-in-sunday-s-spanish-snap-election",
-    "source": "France 24",
-    "pub": "2026-11-28 12:30"
-  },
-  {
     "headline": "Australia's conservatives hope for victory in trendsetting state",
     "headline_fi": "Australia's conservatives hope for victory in trendsetting state",
     "link": "https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state",
@@ -322,13 +399,6 @@
     "pub": "2026-11-28 09:35"
   },
   {
-    "headline": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
-    "headline_fi": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
-    "link": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
-    "source": "France 24",
-    "pub": "2026-11-28 09:12"
-  },
-  {
     "headline": "Ping pongonomics: Can table-tennis bring strangers together to talk about the art of play?",
     "headline_fi": "Ping pongonomics: Can table-tennis bring strangers together to talk about the art of play?",
     "link": "https://www.euronews.com/2026/11/28/ping-pongonomics-can-table-tennis-bring-strangers-together-to-talk-about-the-art-of-play",
@@ -341,20 +411,6 @@
     "link": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic",
     "source": "Euronews",
     "pub": "2026-11-28 09:00"
-  },
-  {
-    "headline": "Taiwan mayoral candidate criticised by Beijing concedes defeat",
-    "headline_fi": "Taiwan mayoral candidate criticised by Beijing concedes defeat",
-    "link": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
-    "source": "France 24",
-    "pub": "2026-11-28 08:25"
-  },
-  {
-    "headline": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
-    "headline_fi": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
-    "link": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
-    "source": "France 24",
-    "pub": "2026-11-28 08:04"
   },
   {
     "headline": "Italy is turning into a solar powerhouse. But what happens when the sun goes down?",
@@ -572,13 +628,6 @@
     "link": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-11-27 16:41"
-  },
-  {
-    "headline": "Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews",
-    "headline_fi": "Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews",
-    "link": "https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews",
-    "source": "Euronews",
-    "pub": "2026-11-27 16:29"
   },
   {
     "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
@@ -1006,13 +1055,6 @@
     "link": "https://www.dw.com/en/have-we-missed-our-chance-to-stop-climate-change/a-79986199?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-20 11:08"
-  },
-  {
-    "headline": "Putin proposes second humanitarian ceasefire — is it a trap?",
-    "headline_fi": "Putin proposes second humanitarian ceasefire — is it a trap?",
-    "link": "https://www.dw.com/en/putin-proposes-second-humanitarian-ceasefire-is-it-a-trap/a-79996772?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-19 22:53"
   },
   {
     "headline": "No mention of fossil fuels in latest COP31 draft deal",
