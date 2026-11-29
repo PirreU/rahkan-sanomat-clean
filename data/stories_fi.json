@@ -1,5 +1,19 @@
 [
   {
+    "headline": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+    "headline_fi": "YK:n asiantuntija Albanese saapui Meksikoon Costa Rican maahantulokiellon jälkeen",
+    "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-29 03:15"
+  },
+  {
+    "headline": "Amid Russian strikes, Ukraine restricts reporting on their impact",
+    "headline_fi": "Venäjän iskujen keskellä Ukraina rajoittaa niiden vaikutuksista raportoimista",
+    "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-29 00:44"
+  },
+  {
     "headline": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
     "headline_fi": "Tulvat iskevät Peruun ja Ecuadoriin, kun voimakas El Niño tuo rankkasateen",
     "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
@@ -78,7 +92,7 @@
   },
   {
     "headline": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
-    "headline_fi": "Israelin Netanyahu ehdottaa kilpailijaa Eisenkotia ensimmäiseksi pääministeriksi kiertävässä pääministerissä",
+    "headline_fi": "Israelin Netanyahu ehdottaa kilpailevaa Eisenkotia ensimmäiseksi pääministeriksi kiertävässä pääministerissä",
     "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
     "source": "France 24",
     "pub": "2026-11-28 18:52"
@@ -127,14 +141,14 @@
   },
   {
     "headline": "Amazon workers rally for global labour strike across 20 countries",
-    "headline_fi": "Amazonin työntekijät kokoontuvat maailmanlaajuiseen työlakkoon 20 maassa",
+    "headline_fi": "Amazon workers rally for global labour strike across 20 countries",
     "link": "https://www.euronews.com/2026/11/28/amazon-workers-rally-for-global-labour-strike-across-20-countries-on-black-friday",
     "source": "Euronews",
     "pub": "2026-11-28 16:47"
   },
   {
     "headline": "Black ice warning in Germany as freezing rain hits on first Sunday of Advent",
-    "headline_fi": "Mustan jään varoitus Saksassa, koska ensimmäisen adventtisunnuntaina sataa jäätävää sadetta",
+    "headline_fi": "Black ice warning in Germany as freezing rain hits on first Sunday of Advent",
     "link": "https://www.euronews.com/2026/11/28/black-ice-warning-in-germany-as-freezing-rain-hits-on-first-sunday-of-advent",
     "source": "Euronews",
     "pub": "2026-11-28 16:40"
@@ -1127,13 +1141,6 @@
     "pub": "2026-11-17 13:00"
   },
   {
-    "headline": "Germany news: Plans for Rwanda migrant hub come under fire",
-    "headline_fi": "Germany news: Plans for Rwanda migrant hub come under fire",
-    "link": "https://www.dw.com/en/germany-news-plans-for-rwanda-migrant-hub-come-under-fire/live-79965639?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-17 12:15"
-  },
-  {
     "headline": "NASA's Voyager 1 reaches a light-day away from Earth",
     "headline_fi": "NASA's Voyager 1 reaches a light-day away from Earth",
     "link": "https://www.dw.com/en/nasa-s-voyager-1-reaches-a-light-day-away-from-earth/a-79961817?maca=en-rss-en-all-1573-rdf",
@@ -1260,13 +1267,6 @@
     "pub": "2026-11-10 05:58"
   },
   {
-    "headline": "Norway's ice hockey team says Russia replacing it at World Juniors",
-    "headline_fi": "Norway's ice hockey team says Russia replacing it at World Juniors",
-    "link": "https://www.dw.com/en/norway-s-ice-hockey-team-says-russia-replacing-it-at-world-juniors/a-79901844?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-09 18:02"
-  },
-  {
     "headline": "37 years after fall of Berlin Wall: How divided are Germans?",
     "headline_fi": "37 years after fall of Berlin Wall: How divided are Germans?",
     "link": "https://www.dw.com/en/37-years-after-fall-of-berlin-wall-how-divided-are-germans/a-79877461?maca=en-rss-en-all-1573-rdf",
@@ -1321,12 +1321,5 @@
     "link": "https://www.dw.com/en/how-berlin-s-arab-queers-are-building-their-community/a-79833143?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-03 16:37"
-  },
-  {
-    "headline": "The dachshund, a humorous icon with political symbolism",
-    "headline_fi": "The dachshund, a humorous icon with political symbolism",
-    "link": "https://www.dw.com/en/the-dachshund-a-humorous-icon-with-political-symbolism/a-79640191?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-10-30 09:57"
   }
 ]
