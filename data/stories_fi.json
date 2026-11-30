@@ -1,5 +1,75 @@
 [
   {
+    "headline": "The biggest winners and losers of Spain’s election night",
+    "headline_fi": "Espanjan vaaliillan suurimmat voittajat ja häviäjät",
+    "link": "https://www.politico.eu/article/spain-election-2026-winners-losers-alberto-nunez-feijoo-santiago-abascal-pedro-sanchez/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 05:00"
+  },
+  {
+    "headline": "Paris court to rule on Nicolas Sarkozy’s appeal in Libyan campaign funding case",
+    "headline_fi": "Pariisin tuomioistuin ratkaisee Nicolas Sarkozyn valituksen Libyan kampanjarahoitustapauksessa",
+    "link": "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
+    "source": "France 24",
+    "pub": "2026-11-30 04:38"
+  },
+  {
+    "headline": "North Korean leader Kim Jong Un to visit China, says state media",
+    "headline_fi": "Pohjois-Korean johtaja Kim Jong-un vierailee Kiinassa, kertoo valtion tiedotusvälineet",
+    "link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+    "source": "France 24",
+    "pub": "2026-11-30 04:28"
+  },
+  {
+    "headline": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
+    "headline_fi": "Espanjan oikeisto tervehtii \"laajaista muutosta\", kun Sanchezin kahdeksan vuoden sääntö päättyy",
+    "link": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
+    "source": "France 24",
+    "pub": "2026-11-30 04:13"
+  },
+  {
+    "headline": "Live: Israel approves 'initial pilot' deployment of Gaza stabilisation force",
+    "headline_fi": "Suorana lähetyksenä: Israel hyväksyy Gazan vakautusjoukkojen \"ensimmäisen pilotin\" lähettämisen",
+    "link": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
+    "source": "France 24",
+    "pub": "2026-11-30 03:34"
+  },
+  {
+    "headline": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
+    "headline_fi": "Pakistanilainen astronautti palaa maan päälle Kiinan avaruusasemalle tehdyn maamerkkitehtävän jälkeen",
+    "link": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+    "source": "France 24",
+    "pub": "2026-11-30 02:46"
+  },
+  {
+    "headline": "Trump taunts Sánchez over Spanish election defeat",
+    "headline_fi": "Trump pilkaa Sánchezia Espanjan vaalitappiosta",
+    "link": "https://www.politico.eu/article/spain-election-2026-donald-trump-taunts-pedro-sanchez-over-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 02:18"
+  },
+  {
+    "headline": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
+    "headline_fi": "Espanjalaisen Sanchezin poliittinen elämä loppuu viimein, koska viimeisin uhkapeli ei tuonut tulosta",
+    "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+    "source": "France 24",
+    "pub": "2026-11-30 02:02"
+  },
+  {
+    "headline": "Spain's conservatives and far-right win general election",
+    "headline_fi": "Espanjan konservatiivit ja äärioikeisto voittivat parlamenttivaalit",
+    "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 01:16"
+  },
+  {
+    "headline": "Spain's Popular Party wins election, secures majority with far-right Vox",
+    "headline_fi": "Espanjan kansanpuolue voitti vaalit ja sai enemmistön äärioikeistolaisen Voxin kanssa",
+    "link": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+    "source": "Euronews",
+    "pub": "2026-11-30 00:30"
+  },
+  {
     "headline": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
     "headline_fi": "🔴 Espanjan vaalit suorana: oikeistopuolueet tiellä voittaakseen parlamentin enemmistön, lopettaa Sanchezin aikakauden",
     "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
@@ -29,7 +99,7 @@
   },
   {
     "headline": "Sweden’s Kristersson set for second term as PM with centrist, far-right backing",
-    "headline_fi": "Ruotsin Kristersson asettui toiselle kaudelle pääministerinä keskustalaisen äärioikeiston tukemana",
+    "headline_fi": "Ruotsin Kristersson asettui toiselle kaudelle pääministeriksi keskustan äärioikeiston tukemana",
     "link": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-11-29 22:46"
@@ -71,70 +141,70 @@
   },
   {
     "headline": "Estonia - Closing the Russian Border: Fair or Folly?",
-    "headline_fi": "Viro - Venäjän rajan sulkeminen: reilua vai mieletöntä?",
+    "headline_fi": "Estonia - Closing the Russian Border: Fair or Folly?",
     "link": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
     "source": "France 24",
     "pub": "2026-11-29 22:20"
   },
   {
     "headline": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-    "headline_fi": "Ukraina: Tappavat hyökkäykset kohdistuivat asuinrakennuksiin Zaporizhzhiassa ja Odesassa",
+    "headline_fi": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
     "link": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
     "source": "Euronews",
     "pub": "2026-11-29 22:19"
   },
   {
     "headline": "Spain holds breath as polls close in vote on Sanchez era",
-    "headline_fi": "Espanja pidättelee hengitystä, kun äänestykset lähestyvät Sanchezin aikakautta",
+    "headline_fi": "Spain holds breath as polls close in vote on Sanchez era",
     "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
     "source": "France 24",
     "pub": "2026-11-29 22:01"
   },
   {
     "headline": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
-    "headline_fi": "Talous: S&P muuttaa Ranskan näkymät \"vakaista\" \"negatiivisiksi\"",
+    "headline_fi": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
     "link": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
     "source": "France 24",
     "pub": "2026-11-29 21:56"
   },
   {
     "headline": "Duterte on ICC trial over Philippines drug war killings",
-    "headline_fi": "Duterte ICC:n oikeudenkäynnissä Filippiinien huumesodan murhista",
+    "headline_fi": "Duterte on ICC trial over Philippines drug war killings",
     "link": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
     "source": "Euronews",
     "pub": "2026-11-29 21:40"
   },
   {
     "headline": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
-    "headline_fi": "PP:n ja Voxin ennustettiin saavansa kapean parlamentaarisen enemmistön vaaleissa koulujen sulkeutuessa Espanjassa",
+    "headline_fi": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
     "link": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
     "source": "Euronews",
     "pub": "2026-11-29 21:29"
   },
   {
     "headline": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
-    "headline_fi": "Informer TV:n omistaja Vucicevic pidätettiin: Onko tilittäminen Serbian pro-Vucic-mediakoneiston kanssa alkanut?",
+    "headline_fi": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
     "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-29 21:14"
   },
   {
     "headline": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
-    "headline_fi": "🔴 Espanja suorana: ääntenlaskenta käynnissä keskeisissä vaaleissa, jotka saattavat johtaa Sanchezin menetykseen",
+    "headline_fi": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
     "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
     "source": "France 24",
     "pub": "2026-11-29 21:09"
   },
   {
     "headline": "Police shoot Albanian MP with rubber bullet during anti-government protest",
-    "headline_fi": "Poliisi ampui albanialaista kansanedustajaa kumiluodeilla hallituksen vastaisen mielenosoituksen aikana",
+    "headline_fi": "Police shoot Albanian MP with rubber bullet during anti-government protest",
     "link": "https://www.politico.eu/article/police-shoot-albanian-mp-kliti-hoti-with-rubber-bullet-during-anti-government-protest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-11-29 20:11"
   },
   {
     "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-    "headline_fi": "Israelin Eisenkot väheksyi yhtenäishallituksen vaihtoehtoa tavattuaan Netanjahun",
+    "headline_fi": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
     "link": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
     "source": "France 24",
     "pub": "2026-11-29 19:46"
@@ -175,6 +245,13 @@
     "pub": "2026-11-29 19:00"
   },
   {
+    "headline": "UK-EU food deal ends the ‘sausage war’",
+    "headline_fi": "UK-EU food deal ends the ‘sausage war’",
+    "link": "https://www.politico.eu/article/uk-eu-food-deal-ends-sausage-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-29 19:00"
+  },
+  {
     "headline": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
     "headline_fi": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
     "link": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
@@ -182,8 +259,8 @@
     "pub": "2026-11-29 18:46"
   },
   {
-    "headline": "Spain election live: Right-wing parties on course to win majority, end Sanchez era",
-    "headline_fi": "Spain election live: Right-wing parties on course to win majority, end Sanchez era",
+    "headline": "Sanchez concedes as right-wing parties win majority of seats",
+    "headline_fi": "Sanchez concedes as right-wing parties win majority of seats",
     "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
     "source": "France 24",
     "pub": "2026-11-29 18:40"
@@ -217,18 +294,11 @@
     "pub": "2026-11-29 17:34"
   },
   {
-    "headline": "Sánchez on track to lose Spanish election — live updates",
-    "headline_fi": "Sánchez on track to lose Spanish election — live updates",
+    "headline": "Sánchez loses Spanish election — as it happened",
+    "headline_fi": "Sánchez loses Spanish election — as it happened",
     "link": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-11-29 17:18"
-  },
-  {
-    "headline": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-    "headline_fi": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-    "link": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-    "source": "France 24",
-    "pub": "2026-11-29 17:10"
   },
   {
     "headline": "New cars to comply with European law regulating brakes, tyres and battery wear",
@@ -238,39 +308,11 @@
     "pub": "2026-11-29 16:51"
   },
   {
-    "headline": "To run or not to run ? That is the question facing François Hollande",
-    "headline_fi": "To run or not to run ? That is the question facing François Hollande",
-    "link": "https://www.france24.com/en/video/20261129-to-run-or-not-to-run-that-is-the-question-facing-fran%C3%A7ois-hollande",
-    "source": "France 24",
-    "pub": "2026-11-29 16:45"
-  },
-  {
     "headline": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
     "headline_fi": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
     "link": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-29 16:33"
-  },
-  {
-    "headline": "Record turnout in pivotal Spanish election",
-    "headline_fi": "Record turnout in pivotal Spanish election",
-    "link": "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-29 16:27"
-  },
-  {
-    "headline": "Spanish election dominated by concerns over housing affordability",
-    "headline_fi": "Spanish election dominated by concerns over housing affordability",
-    "link": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
-    "source": "France 24",
-    "pub": "2026-11-29 16:20"
-  },
-  {
-    "headline": "Spanish election dominated by housing issues and potential far-right gains",
-    "headline_fi": "Spanish election dominated by housing issues and potential far-right gains",
-    "link": "https://www.france24.com/en/spanish-election-dominated-by-housing-issues-and-potential-far-right-gains",
-    "source": "France 24",
-    "pub": "2026-11-29 16:10"
   },
   {
     "headline": "Why are there so many systems for tracking inequality and deprivation?",
@@ -292,13 +334,6 @@
     "link": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas",
     "source": "Euronews",
     "pub": "2026-11-29 15:11"
-  },
-  {
-    "headline": "Expect more frequent cyberattacks, warns minister after UK government hack",
-    "headline_fi": "Expect more frequent cyberattacks, warns minister after UK government hack",
-    "link": "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-29 14:47"
   },
   {
     "headline": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
@@ -348,13 +383,6 @@
     "link": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-29 10:34"
-  },
-  {
-    "headline": "Spain's conservatives, Sanchez's left neck-and-neck in snap election",
-    "headline_fi": "Spain's conservatives, Sanchez's left neck-and-neck in snap election",
-    "link": "https://www.dw.com/en/spain-s-conservatives-sanchez-s-left-neck-and-neck-in-snap-election/live-80088854?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 09:59"
   },
   {
     "headline": "Shattered windows and scattered glass at Los Angeles airport after 5.0 earthquake",
@@ -411,13 +439,6 @@
     "link": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-29 07:16"
-  },
-  {
-    "headline": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
-    "headline_fi": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
-    "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-europas-milliardenproblem-bei-der-verteidigung-mit-moritz-schularick/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-29 06:01"
   },
   {
     "headline": "Bondi beach attack hero receives Australia's civilian bravery award",
@@ -483,13 +504,6 @@
     "pub": "2026-11-28 19:28"
   },
   {
-    "headline": "Albania’s Independence Day rocked by violent protests over corruption",
-    "headline_fi": "Albania’s Independence Day rocked by violent protests over corruption",
-    "link": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-28 19:23"
-  },
-  {
     "headline": "Latest news bulletin | November 28th, 2026 – Evening",
     "headline_fi": "Latest news bulletin | November 28th, 2026 – Evening",
     "link": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-evening",
@@ -502,13 +516,6 @@
     "link": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days",
     "source": "Euronews",
     "pub": "2026-11-28 18:30"
-  },
-  {
-    "headline": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
-    "headline_fi": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
-    "link": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-28 17:49"
   },
   {
     "headline": "Police search home of Marine Le Pen aide as part of probe into Interior Ministry leaks to the party",
@@ -656,13 +663,6 @@
     "link": "https://www.euronews.com/2026/11/28/ping-pongonomics-can-table-tennis-bring-strangers-together-to-talk-about-the-art-of-play",
     "source": "Euronews",
     "pub": "2026-11-28 09:10"
-  },
-  {
-    "headline": "How sifting through sewage could help scientists spot the next pandemic",
-    "headline_fi": "How sifting through sewage could help scientists spot the next pandemic",
-    "link": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic",
-    "source": "Euronews",
-    "pub": "2026-11-28 09:00"
   },
   {
     "headline": "France seeks German man in Channel migrant boat probe",
