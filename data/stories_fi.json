@@ -1,10 +1,66 @@
 [
   {
+    "headline": "Angst um die Ukraine und Deutschlands Führungsrolle. Mit Claudia Major",
+    "headline_fi": "Pelko Ukrainan ja Saksan johtajuuden vuoksi.Claudia Majorin kanssa",
+    "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/angst-um-die-ukraine-und-deutschlands-fuhrungsrolle-mit-claudia-major/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-05 06:01"
+  },
+  {
+    "headline": "US immigration agent shoots, critically injures man in Texas",
+    "headline_fi": "Yhdysvaltain maahanmuuttoagentti ampui ja haavoitti vakavasti miestä Texasissa",
+    "link": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-05 05:24"
+  },
+  {
+    "headline": "Europe Tonight: Why should European consumers buy EU goods? How to know if it is safe?",
+    "headline_fi": "Europe Tonight: Miksi eurooppalaisten kuluttajien pitäisi ostaa EU:n tuotteita?Mistä tietää, onko se turvallista?",
+    "link": "https://www.euronews.com/2026/12/05/europe-tonight-why-should-european-consumers-buy-eu-goods-how-to-know-if-it-is-safe",
+    "source": "Euronews",
+    "pub": "2026-12-05 05:20"
+  },
+  {
+    "headline": "US F-16 fighter jet goes down near Strait of Hormuz",
+    "headline_fi": "Yhdysvaltain F-16-hävittäjä putosi Hormuzin salmen lähellä",
+    "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-05 02:33"
+  },
+  {
+    "headline": "Russia: What really happened at the nuclear research center blast?",
+    "headline_fi": "Venäjä: Mitä todella tapahtui ydintutkimuskeskuksen räjähdyksessä?",
+    "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-05 01:59"
+  },
+  {
+    "headline": "Tunisia: At least 23 people dead after migrant boat capsizes",
+    "headline_fi": "Tunisia: Ainakin 23 ihmistä kuoli siirtolaisveneen kaatuessa",
+    "link": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-05 01:02"
+  },
+  {
+    "headline": "Return of the Mac(ron)? Handling the Kremlin, A new reign in Spain, & Beijing’s ‘Dictator Diplomacy’",
+    "headline_fi": "Mac(ronin) paluu?Kremlin käsittely, uusi hallituskausi Espanjassa ja Pekingin \"diktaattoridiplomatia\"",
+    "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy",
+    "source": "France 24",
+    "pub": "2026-12-05 00:36"
+  },
+  {
     "headline": "Europe Tonight: Five die in fire ignited by blast at Russian nuclear facility, what do we know?",
     "headline_fi": "Europe Tonight: Viisi kuoli tulipalossa, joka syttyi räjähdyksessä Venäjän ydinlaitoksella, mitä tiedämme?",
     "link": "https://www.euronews.com/2026/12/04/europe-tonight-five-die-in-fire-ignited-by-blast-at-russian-nuclear-facility-what-do-we-kn",
     "source": "Euronews",
     "pub": "2026-12-05 00:15"
+  },
+  {
+    "headline": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
+    "headline_fi": "Abiy Ahmedista tulee presidentti sen jälkeen, kun lainsäätäjät tukivat suurta perustuslakimuutosta",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
+    "source": "France 24",
+    "pub": "2026-12-05 00:03"
   },
   {
     "headline": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing",
@@ -85,56 +141,56 @@
   },
   {
     "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-    "headline_fi": "Kremlin mukaan kaikki on \"hallinnassa\", kun viisi ihmistä kuoli suuressa Venäjän ydinlaitoksessa",
+    "headline_fi": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
     "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-04 20:13"
   },
   {
     "headline": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
-    "headline_fi": "Ukraina: Iso-Britannia ja Ranska pitävät puhelun transkriptiota \"hölynpölynä\"",
+    "headline_fi": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
     "link": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-04 20:02"
   },
   {
     "headline": "France deports Swedish climate academic Andreas Malm over October 7 comments",
-    "headline_fi": "Ranska karkotti ruotsalaisen ilmastoakatemikon Andreas Malmin 7. lokakuuta",
+    "headline_fi": "France deports Swedish climate academic Andreas Malm over October 7 comments",
     "link": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
     "source": "France 24",
     "pub": "2026-12-04 19:53"
   },
   {
     "headline": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
-    "headline_fi": "EU leikkaa kriittisten mineraalien ja metalliromun vientiä Kiinan riippuvuuden torjumiseksi",
+    "headline_fi": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
     "link": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-04 19:48"
   },
   {
     "headline": "Portuguese artist Vhils to be named Knight of France's Order of Arts and Letters",
-    "headline_fi": "Portugalilainen taiteilija Vhils nimetään Ranskan taiteen ja kirjallisuuden ritariksi",
+    "headline_fi": "Portuguese artist Vhils to be named Knight of France's Order of Arts and Letters",
     "link": "https://www.euronews.com/2026/12/04/portuguese-artist-vhils-to-be-named-knight-of-frances-order-of-arts-and-letters",
     "source": "Euronews",
     "pub": "2026-12-04 19:39"
   },
   {
     "headline": "Are Russian athletes creeping back into international sports competitions?",
-    "headline_fi": "Hiipivätkö venäläiset urheilijat takaisin kansainvälisiin urheilukilpailuihin?",
+    "headline_fi": "Are Russian athletes creeping back into international sports competitions?",
     "link": "https://www.euronews.com/2026/12/04/are-russian-athletes-creeping-back-into-international-sports-competitions",
     "source": "Euronews",
     "pub": "2026-12-04 19:35"
   },
   {
     "headline": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
-    "headline_fi": "Mielenosoituksia ja yhteenottoja Libanonissa, kuten Hizbollah kutsuu \"raivopäiväksi\"",
+    "headline_fi": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
     "link": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-04 19:30"
   },
   {
     "headline": "France pays national tribute to victims of racist attack in Trappes",
-    "headline_fi": "Ranska osoittaa kansallista kunnioitusta Trappesin rasistisen hyökkäyksen uhreille",
+    "headline_fi": "France pays national tribute to victims of racist attack in Trappes",
     "link": "https://www.euronews.com/2026/12/04/france-pays-national-tribute-to-victims-of-racist-attack-in-trappes",
     "source": "Euronews",
     "pub": "2026-12-04 19:28"
@@ -329,13 +385,6 @@
     "pub": "2026-12-04 16:52"
   },
   {
-    "headline": "France 24 at 20: Reporter James Andre shares his most memorable moment",
-    "headline_fi": "France 24 at 20: Reporter James Andre shares his most memorable moment",
-    "link": "https://www.france24.com/en/video/20261204-france-24-at-20-reporter-james-andre-shares-his-most-memorable-moment",
-    "source": "France 24",
-    "pub": "2026-12-04 16:49"
-  },
-  {
     "headline": "EU allows growing exports of banned pesticides despite pledge to end trade",
     "headline_fi": "EU allows growing exports of banned pesticides despite pledge to end trade",
     "link": "https://www.euronews.com/2026/12/04/eu-allows-growing-exports-of-banned-pesticides-despite-pledge-to-end-trade",
@@ -355,13 +404,6 @@
     "link": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-04 16:43"
-  },
-  {
-    "headline": "Pressure mounts on CNews, France's version of Fox News",
-    "headline_fi": "Pressure mounts on CNews, France's version of Fox News",
-    "link": "https://www.france24.com/en/tv-shows/scoop/20261204-pressure-mounts-on-cnews-france-s-version-of-fox-news",
-    "source": "France 24",
-    "pub": "2026-12-04 16:31"
   },
   {
     "headline": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
@@ -448,13 +490,6 @@
     "pub": "2026-12-04 14:19"
   },
   {
-    "headline": "Explosion at Russian nuclear research center kills 5 employees",
-    "headline_fi": "Explosion at Russian nuclear research center kills 5 employees",
-    "link": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-04 14:17"
-  },
-  {
     "headline": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
     "headline_fi": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
     "link": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
@@ -476,25 +511,11 @@
     "pub": "2026-12-04 13:28"
   },
   {
-    "headline": "Indonesia: Over 60 killed in Papua region riots",
-    "headline_fi": "Indonesia: Over 60 killed in Papua region riots",
-    "link": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-04 13:11"
-  },
-  {
     "headline": "Latest news bulletin | December 4th, 2026 – Midday",
     "headline_fi": "Latest news bulletin | December 4th, 2026 – Midday",
     "link": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-midday",
     "source": "Euronews",
     "pub": "2026-12-04 13:00"
-  },
-  {
-    "headline": "Japanese court backs overseas same-sex marriage for first time",
-    "headline_fi": "Japanese court backs overseas same-sex marriage for first time",
-    "link": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-04 12:55"
   },
   {
     "headline": "Best and worst dressed: Women outshine boys on red carpet of 'Dune: Part Three' premiere",
@@ -593,13 +614,6 @@
     "link": "https://www.euronews.com/2026/12/04/popular-wellness-influencers-spread-nutrition-misinformation-on-tiktok-and-instagram-study",
     "source": "Euronews",
     "pub": "2026-12-04 12:00"
-  },
-  {
-    "headline": "Germany news: Few retailers expect strong Christmas sales",
-    "headline_fi": "Germany news: Few retailers expect strong Christmas sales",
-    "link": "https://www.dw.com/en/germany-news-few-retailers-expect-strong-christmas-sales/live-80138929?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-04 11:57"
   },
   {
     "headline": "EU security advisor: shooting down Russian missiles is 'necessary'",
@@ -985,13 +999,6 @@
     "link": "https://www.dw.com/en/can-rassvet-russia-s-starlink-change-the-course-of-the-war-in-ukraine/a-80052579?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-26 07:45"
-  },
-  {
-    "headline": "Peter Magyar meets Volodymyr Zelenskyy: Hungary and Ukraine make a fresh start after the icy relations of the Viktor Orban era",
-    "headline_fi": "Peter Magyar meets Volodymyr Zelenskyy: Hungary and Ukraine make a fresh start after the icy relations of the Viktor Orban era",
-    "link": "https://www.dw.com/en/peter-magyar-meets-volodymyr-zelenskyy-hungary-and-ukraine-make-a-fresh-start-after-the-icy-relations-of-the-viktor-orban-era/a-80054175?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-25 20:52"
   },
   {
     "headline": "€561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink",
