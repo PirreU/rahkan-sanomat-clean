@@ -1,5 +1,19 @@
 [
   {
+    "headline": "Human remains found after shark attack on surfer in Australia",
+    "headline_fi": "Ihmisjäännökset löydettiin surffaajan hain hyökkäyksen jälkeen Australiasta",
+    "link": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-06 03:49"
+  },
+  {
+    "headline": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+    "headline_fi": "Iran sanoo, että Hormuzin salmessa on räjähtänyt viisi tankkeria",
+    "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-06 00:20"
+  },
+  {
     "headline": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
     "headline_fi": "Hizbollah lupaa jatkaa mielenosoituksia loputtomiin, kun jännitteet Libanonin hallituksen kanssa kärjistyvät",
     "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
@@ -8,15 +22,15 @@
   },
   {
     "headline": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
-    "headline_fi": "Dohan foorumi: Al-Sharaa kuvaa uutta Syyriaa, Turkki vaatii uutta alueellista turvallisuutta, Venäjän uutta \"suurta strategiaa\"",
+    "headline_fi": "Dohan foorumi: Al-Sharaa kuvaa uutta Syyriaa, Turkki vaatii uutta alueellista turvallisuutta, Venäjän uutta \"suuria strategiaa\"",
     "link": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
     "source": "Euronews",
     "pub": "2026-12-05 22:21"
   },
   {
-    "headline": "Pakistan: Three foreign nationals killed in mine attack",
-    "headline_fi": "Pakistan: Kolme ulkomaalaista kuoli miinahyökkäyksessä",
-    "link": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+    "headline": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+    "headline_fi": "Pakistan: 3 ulkomaalaista 8 kuolleista miinahyökkäyksessä",
+    "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-05 22:01"
   },
@@ -78,7 +92,7 @@
   },
   {
     "headline": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
-    "headline_fi": "UNESCO lisää zelligen mosaiikkitaidetta kulttuuriperintöluetteloon, mikä herättää uudelleen Algerian ja Marokon väliset jännitteet",
+    "headline_fi": "Unesco lisää zelligen mosaiikkitaidetta kulttuuriperintöluetteloon, mikä herättää uudelleen Algerian ja Marokon väliset jännitteet",
     "link": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions",
     "source": "France 24",
     "pub": "2026-12-05 17:57"
@@ -120,21 +134,21 @@
   },
   {
     "headline": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
-    "headline_fi": "Yhdysvallat pelastaa F-16-lentäjän Omanin edustalla, kun Iran sanoo, että kone osui ystävälliseen tulipaloon",
+    "headline_fi": "Yhdysvallat pelastaa F-16-lentäjän Omanin edustalla, kun Iran sanoo, että kone osui ystävällisestä tulipalosta",
     "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
     "source": "France 24",
     "pub": "2026-12-05 16:55"
   },
   {
     "headline": "Armenia's draft equality law leaves queer citizens skeptical",
-    "headline_fi": "Armenian tasa-arvolakiluonnos jättää omituiset kansalaiset skeptisiksi",
+    "headline_fi": "Armenia's draft equality law leaves queer citizens skeptical",
     "link": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-05 16:44"
   },
   {
     "headline": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
-    "headline_fi": "Iranin armeija syyttää ystävällistä tulipaloa Yhdysvaltain F-16-turmassa Hormuzin salmessa",
+    "headline_fi": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
     "link": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
     "source": "France 24",
     "pub": "2026-12-05 16:37"
@@ -217,8 +231,8 @@
     "pub": "2026-12-05 14:20"
   },
   {
-    "headline": "MI6 chief warns of AI's 'catastropics risks', urges collective action over 'peril'",
-    "headline_fi": "MI6 chief warns of AI's 'catastropics risks', urges collective action over 'peril'",
+    "headline": "MI6 chief warns of AI's 'catastrophic risks', urges collective action over 'peril'",
+    "headline_fi": "MI6 chief warns of AI's 'catastrophic risks', urges collective action over 'peril'",
     "link": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
     "source": "France 24",
     "pub": "2026-12-05 14:17"
@@ -446,13 +460,6 @@
     "link": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-04 22:03"
-  },
-  {
-    "headline": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-    "headline_fi": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-    "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-04 21:54"
   },
   {
     "headline": "Trump says it's up to Poland whether to shoot down Russian missiles",
@@ -992,13 +999,6 @@
     "link": "https://www.dw.com/en/germany-2-arrested-suspected-of-plotting-synagogue-attack/a-80057715?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-26 11:37"
-  },
-  {
-    "headline": "Russia-Ukraine war extends to Baltic, Mediterranean",
-    "headline_fi": "Russia-Ukraine war extends to Baltic, Mediterranean",
-    "link": "https://www.dw.com/en/russia-ukraine-war-extends-to-baltic-mediterranean/a-80054604?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-26 11:27"
   },
   {
     "headline": "€561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink",
