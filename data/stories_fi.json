@@ -1,5 +1,68 @@
 [
   {
+    "headline": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+    "headline_fi": "Yhdistymistä kannattava oppositio nousi Pohjois-Kyproksen parlamenttivaalien kärkeen",
+    "link": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+    "source": "France 24",
+    "pub": "2026-12-07 04:05"
+  },
+  {
+    "headline": "US government seeks oversight of AI cryptography work, Altman says",
+    "headline_fi": "Yhdysvaltain hallitus haluaa valvoa tekoälyn salaustyötä, Altman sanoo",
+    "link": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+    "source": "France 24",
+    "pub": "2026-12-07 03:40"
+  },
+  {
+    "headline": "US military kills 2 in Caribbean boat strike",
+    "headline_fi": "Yhdysvaltain armeija tappoi kaksi Karibian laivaiskussa",
+    "link": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-07 03:28"
+  },
+  {
+    "headline": "US says American aircraft mistakenly targeted F-16 downed near Iran",
+    "headline_fi": "Yhdysvaltain mukaan amerikkalainen lentokone kohdistaa vahingossa F-16:een, ja se pudotettiin Iranin lähellä",
+    "link": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-07 01:26"
+  },
+  {
+    "headline": "Twenty-five years of repression through the lens of exile",
+    "headline_fi": "25 vuotta sortoa maanpaon linssin läpi",
+    "link": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
+    "source": "France 24",
+    "pub": "2026-12-06 23:58"
+  },
+  {
+    "headline": "Netherlands: Hundreds march in The Hague in support of the ICC",
+    "headline_fi": "Alankomaat: Sadat marssivat Haagissa Kansainvälisen rikostuomioistuimen tukemiseksi",
+    "link": "https://www.euronews.com/video/2026/12/06/netherlands-hundreds-march-in-the-hague-in-support-of-the-icc",
+    "source": "Euronews",
+    "pub": "2026-12-06 23:51"
+  },
+  {
+    "headline": "Hezbollah supporters block Beirut airport route amid government clashes",
+    "headline_fi": "Hizbollahin kannattajat estävät Beirutin lentokentän reitin hallituksen yhteenotoissa",
+    "link": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+    "source": "France 24",
+    "pub": "2026-12-06 23:46"
+  },
+  {
+    "headline": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
+    "headline_fi": "EU näkee \"uuden aikakauden\" Euroopan ja Persianlahden suhteissa, ja Turkki vaatii alueellisen turvallisuuden omavaraisuutta",
+    "link": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
+    "source": "Euronews",
+    "pub": "2026-12-06 23:02"
+  },
+  {
+    "headline": "Thousands take to Mexico's streets to protest electoral rules",
+    "headline_fi": "Tuhannet ihmiset tulevat Meksikon kaduille osoittamaan mieltään vaalisääntöjä vastaan",
+    "link": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+    "source": "France 24",
+    "pub": "2026-12-06 22:35"
+  },
+  {
     "headline": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
     "headline_fi": "Marine Le Pen & Giorgia Meloni: Kuka hyötyy jälleennäkemisestä?",
     "link": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
@@ -14,8 +77,8 @@
     "pub": "2026-12-06 21:57"
   },
   {
-    "headline": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government",
-    "headline_fi": "Israelin oppositiojohtaja Gadi Eisenkot sanoo muodostaneensa vähemmistöhallituksen",
+    "headline": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+    "headline_fi": "Israelin Gadi Eisenkot sanoo muodostaneensa hallituksen, kun hän aikoo korvata Netanyahun pääministerinä",
     "link": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
     "source": "Euronews",
     "pub": "2026-12-06 21:55"
@@ -78,63 +141,63 @@
   },
   {
     "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-    "headline_fi": "Israelin armeija tappoi Hamasin aseellisen siiven päällikön Gazan iskussa",
+    "headline_fi": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
     "link": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
     "source": "France 24",
     "pub": "2026-12-06 18:37"
   },
   {
     "headline": "823 migrants cross from France to Britain in a single day, a record for 2026 so far",
-    "headline_fi": "823 siirtolaista kulkee Ranskasta Britanniaan yhdessä päivässä, ennätys vuonna 2026.",
+    "headline_fi": "823 migrants cross from France to Britain in a single day, a record for 2026 so far",
     "link": "https://www.euronews.com/2026/12/06/823-migrants-cross-from-france-to-britain-in-13-boats-in-a-single-day-a-record-for-2026-so",
     "source": "Euronews",
     "pub": "2026-12-06 18:32"
   },
   {
     "headline": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
-    "headline_fi": "Ukraina: Volodymyr Zelenskyy Isossa-Britanniassa yhteistyön vahvistamiseksi",
+    "headline_fi": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
     "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-06 18:28"
   },
   {
     "headline": "Incumbent Gambian President Barrow secures third term after marble count",
-    "headline_fi": "Gambian nykyinen presidentti Barrow saavuttaa kolmannen kauden marmorilaskennan jälkeen",
+    "headline_fi": "Incumbent Gambian President Barrow secures third term after marble count",
     "link": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
     "source": "France 24",
     "pub": "2026-12-06 18:07"
   },
   {
     "headline": "Some scientists have linked tear gas to reproduction issues",
-    "headline_fi": "Jotkut tutkijat ovat yhdistäneet kyynelkaasun lisääntymisongelmiin",
+    "headline_fi": "Some scientists have linked tear gas to reproduction issues",
     "link": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-06 18:03"
   },
   {
     "headline": "Chuck Schumer to retire from US Senate in 2029",
-    "headline_fi": "Chuck Schumer jää eläkkeelle Yhdysvaltain senaatista vuonna 2029",
+    "headline_fi": "Chuck Schumer to retire from US Senate in 2029",
     "link": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-06 17:55"
   },
   {
     "headline": "Israel : Opposition parties devided over how to end Netanyahu's rule",
-    "headline_fi": "Israel: Oppositiopuolueet ovat eri mieltä siitä, kuinka Netanjahun hallinto lopetetaan",
+    "headline_fi": "Israel : Opposition parties devided over how to end Netanyahu's rule",
     "link": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
     "source": "France 24",
     "pub": "2026-12-06 17:43"
   },
   {
     "headline": "Nigeria: At least 80 killed in attacks in Plateau State",
-    "headline_fi": "Nigeria: Ainakin 80 kuoli iskuissa Plateaun osavaltiossa",
+    "headline_fi": "Nigeria: At least 80 killed in attacks in Plateau State",
     "link": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-06 17:23"
   },
   {
     "headline": "Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea",
-    "headline_fi": "Puola sieppasi venäläisen Il-20-tiedustelukoneen Itämeren yllä",
+    "headline_fi": "Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea",
     "link": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
     "source": "Euronews",
     "pub": "2026-12-06 16:38"
@@ -161,9 +224,9 @@
     "pub": "2026-12-06 16:16"
   },
   {
-    "headline": "Huge car bomb exploded near Pakistani copper mine, officials say",
-    "headline_fi": "Huge car bomb exploded near Pakistani copper mine, officials say",
-    "link": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf",
+    "headline": "Car bomb used in militant attack on Pakistani mine, officials say",
+    "headline_fi": "Car bomb used in militant attack on Pakistani mine, officials say",
+    "link": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-06 15:51"
   },
@@ -259,46 +322,11 @@
     "pub": "2026-12-06 12:16"
   },
   {
-    "headline": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
-    "headline_fi": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
-    "link": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
-    "source": "France 24",
-    "pub": "2026-12-06 12:12"
-  },
-  {
-    "headline": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, Léon Marchand on another level",
-    "headline_fi": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, Léon Marchand on another level",
-    "link": "https://www.france24.com/en/europe/20261206-the-week-in-pictures-sanchez-defeated-jensen-huang-in-congress-leon-marchand-on-another-level",
-    "source": "France 24",
-    "pub": "2026-12-06 12:00"
-  },
-  {
-    "headline": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-    "headline_fi": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-    "link": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
-    "source": "France 24",
-    "pub": "2026-12-06 11:55"
-  },
-  {
-    "headline": "Pakistan says all attackers are dead following a mining camp attack",
-    "headline_fi": "Pakistan says all attackers are dead following a mining camp attack",
-    "link": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-    "source": "France 24",
-    "pub": "2026-12-06 11:52"
-  },
-  {
     "headline": "Israel says it killed Hamas military chief in Gaza strike",
     "headline_fi": "Israel says it killed Hamas military chief in Gaza strike",
     "link": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-06 11:51"
-  },
-  {
-    "headline": "Iran says war with US remains volatile as leaders attend Doha Forum",
-    "headline_fi": "Iran says war with US remains volatile as leaders attend Doha Forum",
-    "link": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
-    "source": "France 24",
-    "pub": "2026-12-06 11:47"
   },
   {
     "headline": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
@@ -439,13 +467,6 @@
     "link": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
     "source": "Euronews",
     "pub": "2026-12-05 21:50"
-  },
-  {
-    "headline": "Yemen: Saudi coalition launches operation against Houthis",
-    "headline_fi": "Yemen: Saudi coalition launches operation against Houthis",
-    "link": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-05 20:17"
   },
   {
     "headline": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
@@ -593,20 +614,6 @@
     "link": "https://www.euronews.com/video/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations",
     "source": "Euronews",
     "pub": "2026-12-05 10:15"
-  },
-  {
-    "headline": "Former US security adviser Bolton sentenced to six months in prison",
-    "headline_fi": "Former US security adviser Bolton sentenced to six months in prison",
-    "link": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
-    "source": "Euronews",
-    "pub": "2026-12-05 09:30"
-  },
-  {
-    "headline": "‘SpaceX is a gatekeeper’: Europe risks being left with satellites it cannot launch, warns industry chief",
-    "headline_fi": "‘SpaceX is a gatekeeper’: Europe risks being left with satellites it cannot launch, warns industry chief",
-    "link": "https://www.euronews.com/2026/12/05/spacex-is-a-gatekeeper-europe-risks-being-left-with-satellites-it-cannot-launch-warns-indu",
-    "source": "Euronews",
-    "pub": "2026-12-05 09:00"
   },
   {
     "headline": "Angst um die Ukraine und Deutschlands Führungsrolle. Mit Claudia Major",
@@ -978,13 +985,6 @@
     "link": "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-27 14:37"
-  },
-  {
-    "headline": "Albania's youth are protesting, no longer leaving the country",
-    "headline_fi": "Albania's youth are protesting, no longer leaving the country",
-    "link": "https://www.dw.com/en/albania-s-youth-are-protesting-no-longer-leaving-the-country/a-80068939?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-26 22:44"
   },
   {
     "headline": "Trial of Berlin woman accused of spying for Russia begins after delay",
