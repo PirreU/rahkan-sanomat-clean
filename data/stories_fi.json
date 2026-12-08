@@ -1,164 +1,591 @@
 [
   {
+    "headline": "Every reason to act",
+    "headline_fi": "Kaikki syyt toimia",
+    "link": "https://www.politico.eu/sponsored-content/every-reason-to-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 16:15"
+  },
+  {
+    "headline": "Uzbekistan turns old mining waste into new metals for the green transition",
+    "headline_fi": "Uzbekistan muuttaa vanhan kaivosjätteen uusiksi metalleiksi vihreää siirtymää varten",
+    "link": "https://www.euronews.com/2026/12/08/uzbekistan-turns-old-mining-waste-into-new-metals-for-the-green-transition",
+    "source": "Euronews",
+    "pub": "2026-12-08 16:00"
+  },
+  {
+    "headline": "Exploring Tokyo through Creative Director Misha Janette and TV presenter Harry Sugiyama",
+    "headline_fi": "Tutustu Tokioon luovan johtajan Misha Janetten ja TV-juontaja Harry Sugiyaman kautta",
+    "link": "https://www.euronews.com/2026/12/08/exploring-tokyo-through-creative-director-misha-janette-and-tv-presenter-harry-sugiyama",
+    "source": "Euronews",
+    "pub": "2026-12-08 16:00"
+  },
+  {
+    "headline": "Europe Tonight: As Europe sees a rise in Eurosceptic governments, is the EU slowly eroding?",
+    "headline_fi": "Europe Tonight: Kun Euroopassa nähdään euroskeptisten hallitusten nousun, eroaako EU hitaasti?",
+    "link": "https://www.euronews.com/2026/12/08/europe-tonight-as-europe-sees-a-rise-in-eurosceptic-governments-is-the-eu-slowly-eroding",
+    "source": "Euronews",
+    "pub": "2026-12-08 15:57"
+  },
+  {
+    "headline": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+    "headline_fi": "\"Pimeä päivä demokratialle\": Äärioikeistopuolue johtaa Saksan valtiota ensimmäistä kertaa natsikauden jälkeen",
+    "link": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+    "source": "France 24",
+    "pub": "2026-12-08 15:45"
+  },
+  {
+    "headline": "Syrians want the film industry to show their country in a positive light",
+    "headline_fi": "Syyrialaiset haluavat elokuvateollisuuden näyttävän maansa positiivisessa valossa",
+    "link": "https://www.france24.com/en/tv-shows/perspective/20261208-syrians-want-the-film-industry-to-show-their-country-in-a-positive-light",
+    "source": "France 24",
+    "pub": "2026-12-08 15:41"
+  },
+  {
+    "headline": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package",
+    "headline_fi": "\"Kill switch\", monipuolistaminen, yhdistetyt autot: Mitä EU:n uudessa Kiinan kauppapaketissa on",
+    "link": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
+    "source": "Euronews",
+    "pub": "2026-12-08 15:30"
+  },
+  {
+    "headline": "Has China overtaken France and Italy to become world's third-largest gold holder?",
+    "headline_fi": "Onko Kiina ohittanut Ranskan ja Italian ja noussut maailman kolmanneksi suurimmaksi kullanhaltijaksi?",
+    "link": "https://www.euronews.com/2026/12/08/has-china-overtaken-france-and-italy-to-become-worlds-third-largest-gold-holder",
+    "source": "Euronews",
+    "pub": "2026-12-08 15:17"
+  },
+  {
+    "headline": "Moment AfD's Siegmund is elected and sworn in as German state premier",
+    "headline_fi": "Moment AfD:n Siegmund valitaan ja vannotaan Saksan osavaltion pääministeriksi",
+    "link": "https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier",
+    "source": "Euronews",
+    "pub": "2026-12-08 15:15"
+  },
+  {
+    "headline": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
+    "headline_fi": "🔴Live: Tuhannet mielenosoittivat Itä-Saksan osavaltiossa äärioikeistolaisen AfD:n noustessa valtaan",
+    "link": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+    "source": "France 24",
+    "pub": "2026-12-08 15:09"
+  },
+  {
+    "headline": "Water Culture House: Copenhagen opens swanky new €134m swimming complex with 10 pools",
+    "headline_fi": "Vesikulttuuritalo: Kööpenhamina avaa upean uuden, 134 miljoonan euron uimakompleksin, jossa on 10 uima-allasta",
+    "link": "https://www.euronews.com/video/2026/12/08/water-culture-house-copenhagen-opens-swanky-new-134m-swimming-complex-with-10-pools",
+    "source": "Euronews",
+    "pub": "2026-12-08 15:07"
+  },
+  {
+    "headline": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
+    "headline_fi": "\"Crimson Thread\": Kuinka Israelin muuri Länsirannalla häiritsee palestiinalaisten elämää",
+    "link": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
+    "source": "France 24",
+    "pub": "2026-12-08 14:55"
+  },
+  {
+    "headline": "Pakistan attacks Afghan site after terror attack on mine project",
+    "headline_fi": "Pakistan hyökkäsi Afganistaniin miinaprojektiin kohdistuneen terrori-iskun jälkeen",
+    "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-08 14:49"
+  },
+  {
+    "headline": "Europe Tonight: What could a new government in Israel mean for the Israel-Palestine conflict",
+    "headline_fi": "Europe Tonight: Mitä Israelin uusi hallitus voisi tarkoittaa Israelin ja Palestiinan väliselle konfliktille",
+    "link": "https://www.euronews.com/2026/12/08/europe-tonight-what-could-a-new-government-in-israel-mean-for-the-israel-palestine-conflic",
+    "source": "Euronews",
+    "pub": "2026-12-08 14:35"
+  },
+  {
+    "headline": "Live: Thousands protest in eastern German state as far-right AfD takes power",
+    "headline_fi": "Live: Tuhannet mielenosoittivat Itä-Saksan osavaltiossa äärioikeistolaisen AfD:n noustessa valtaan",
+    "link": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+    "source": "France 24",
+    "pub": "2026-12-08 14:24"
+  },
+  {
+    "headline": "Germany's AfD becomes first far-right party to lead a state since WWII",
+    "headline_fi": "Saksan AfD:stä tulee ensimmäinen valtiota johtanut äärioikeistopuolue toisen maailmansodan jälkeen",
+    "link": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-08 14:07"
+  },
+  {
+    "headline": "‘We could have prevented that day', Nova survivor on 7 October inquiry",
+    "headline_fi": "\"Olemme voineet estää sen päivän\", Nova selviytyi 7. lokakuuta koskevassa kyselyssä",
+    "link": "https://www.euronews.com/2026/12/08/we-could-have-prevented-that-day-nova-survivor-on-7-october-inquiry",
+    "source": "Euronews",
+    "pub": "2026-12-08 13:56"
+  },
+  {
+    "headline": "Supporters of Hezbollah throw fireworks at police during demonstrations in Beirut",
+    "headline_fi": "Hizbollahin kannattajat heittivät ilotulitteita poliiseja kohti mielenosoitusten aikana Beirutissa",
+    "link": "https://www.euronews.com/video/2026/12/08/supporters-of-hezbollah-throw-fireworks-at-police-during-demonstrations-in-beirut",
+    "source": "Euronews",
+    "pub": "2026-12-08 13:55"
+  },
+  {
+    "headline": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+    "headline_fi": "NASA: Upeat ensimmäiset kuvat Nancy Grace Roman Space Telescopesta",
+    "link": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+    "source": "France 24",
+    "pub": "2026-12-08 13:54"
+  },
+  {
+    "headline": "Europe saw almost 650 million international arrivals from January to September 2026 – up 3%",
+    "headline_fi": "Eurooppaan saapui tammi-syyskuussa 2026 lähes 650 miljoonaa kansainvälistä tuloa – 3 % enemmän",
+    "link": "https://www.euronews.com/2026/12/08/europe-saw-almost-650-million-international-arrivals-from-january-to-september-2026-up-3",
+    "source": "Euronews",
+    "pub": "2026-12-08 13:46"
+  },
+  {
+    "headline": "European coalition pledges €100mn for Ukraine civil protection, Finnish PM says",
+    "headline_fi": "European coalition pledges €100mn for Ukraine civil protection, Finnish PM says",
+    "link": "https://www.euronews.com/2026/12/08/european-coalition-pledges-100mn-for-ukraine-civil-protection-finnish-pm-says",
+    "source": "Euronews",
+    "pub": "2026-12-08 13:39"
+  },
+  {
+    "headline": "Germany’s far right controls state government for first time since Hitler era",
+    "headline_fi": "Germany’s far right controls state government for first time since Hitler era",
+    "link": "https://www.politico.eu/article/germanys-far-right-controls-state-government-for-first-time-since-hitler-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 13:35"
+  },
+  {
+    "headline": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+    "headline_fi": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+    "link": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-08 13:35"
+  },
+  {
+    "headline": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+    "headline_fi": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+    "link": "https://www.france24.com/en/tv-shows/focus/20261208-grieving-south-koreans-find-comfort-in-ai-resurrections-of-the-deceased",
+    "source": "France 24",
+    "pub": "2026-12-08 13:29"
+  },
+  {
+    "headline": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+    "headline_fi": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+    "link": "https://www.france24.com/en/video/20261208-grieving-south-koreans-find-comfort-in-ai-resurrections-of-the-deceased",
+    "source": "France 24",
+    "pub": "2026-12-08 13:29"
+  },
+  {
+    "headline": "The real disaster for the EU | Público - Portugal",
+    "headline_fi": "The real disaster for the EU | Público - Portugal",
+    "link": "https://www.eurotopics.net/en/368419/meloni-and-le-pen-could-they-change-the-face-of-europe?zitat=368373&pk_campaign=rss-en&pk_kwd=2026-12-08#zitat368373",
+    "source": "Eurotopics",
+    "pub": "2026-12-08 13:27"
+  },
+  {
+    "headline": "Debate: Will Germany end up with its first AfD state premier?",
+    "headline_fi": "Debate: Will Germany end up with its first AfD state premier?",
+    "link": "https://www.eurotopics.net/en/368420/will-germany-end-up-with-its-first-afd-state-premier?pk_campaign=rss-en&pk_kwd=2026-12-08",
+    "source": "Eurotopics",
+    "pub": "2026-12-08 13:27"
+  },
+  {
+    "headline": "Debate: Cyprus ready to join the Schengen Area",
+    "headline_fi": "Debate: Cyprus ready to join the Schengen Area",
+    "link": "https://www.eurotopics.net/en/368422/cyprus-ready-to-join-the-schengen-area?pk_campaign=rss-en&pk_kwd=2026-12-08",
+    "source": "Eurotopics",
+    "pub": "2026-12-08 13:27"
+  },
+  {
+    "headline": "Debate: Slovenia: major reforms rejected in referendum",
+    "headline_fi": "Debate: Slovenia: major reforms rejected in referendum",
+    "link": "https://www.eurotopics.net/en/368421/slovenia-major-reforms-rejected-in-referendum?pk_campaign=rss-en&pk_kwd=2026-12-08",
+    "source": "Eurotopics",
+    "pub": "2026-12-08 13:27"
+  },
+  {
+    "headline": "Debate: Eisenkot faces vote of confidence in Knesset",
+    "headline_fi": "Debate: Eisenkot faces vote of confidence in Knesset",
+    "link": "https://www.eurotopics.net/en/368344/eisenkot-faces-vote-of-confidence-in-knesset?pk_campaign=rss-en&pk_kwd=2026-12-08",
+    "source": "Eurotopics",
+    "pub": "2026-12-08 13:27"
+  },
+  {
+    "headline": "Unprecedented AfD electoral success in Saxony-Anhalt: ‘We haven't seen anything like it since 1945’",
+    "headline_fi": "Unprecedented AfD electoral success in Saxony-Anhalt: ‘We haven't seen anything like it since 1945’",
+    "link": "https://www.france24.com/en/video/20261208-afd-three-votes-shy-of-taking-power-in-saxony-anhalt-we-haven-t-seen-anything-like-it-since-1945",
+    "source": "France 24",
+    "pub": "2026-12-08 13:14"
+  },
+  {
+    "headline": "EPP suspends Vučić's SNS over ties with Russia and China",
+    "headline_fi": "EPP suspends Vučić's SNS over ties with Russia and China",
+    "link": "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china",
+    "source": "Euronews",
+    "pub": "2026-12-08 13:14"
+  },
+  {
+    "headline": "War in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid",
+    "headline_fi": "War in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid",
+    "link": "https://www.france24.com/en/video/20261208-war-in-ukraine-zelensky-urges-us-pressure-on-russia-as-trump-threatens-to-cut-aid",
+    "source": "France 24",
+    "pub": "2026-12-08 13:09"
+  },
+  {
+    "headline": "NATO partner countries cry foul over closure of their embassy building",
+    "headline_fi": "NATO partner countries cry foul over closure of their embassy building",
+    "link": "https://www.politico.eu/article/nato-partner-countries-outcry-embassy-building-closure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 13:08"
+  },
+  {
+    "headline": "Syria, two years after Assad's fall: Security, justice, economy top new govt challenges",
+    "headline_fi": "Syria, two years after Assad's fall: Security, justice, economy top new govt challenges",
+    "link": "https://www.france24.com/en/video/20261208-syria-two-years-after-assad-s-fall-security-justice-economy-top-new-govt-challenges",
+    "source": "France 24",
+    "pub": "2026-12-08 13:07"
+  },
+  {
+    "headline": "Post-war Syria: Economic hardship and security challenges persist",
+    "headline_fi": "Post-war Syria: Economic hardship and security challenges persist",
+    "link": "https://www.france24.com/en/video/20261208-post-war-syria-economic-hardship-and-security-challenges-persist",
+    "source": "France 24",
+    "pub": "2026-12-08 13:06"
+  },
+  {
+    "headline": "Military exemption remains divise issue as Israel's Eisenkot strives to keep coalition together",
+    "headline_fi": "Military exemption remains divise issue as Israel's Eisenkot strives to keep coalition together",
+    "link": "https://www.france24.com/en/video/20261208-military-exemption-remains-divise-issue-as-israel-s-eisenkot-strives-to-keep-coalition-together",
+    "source": "France 24",
+    "pub": "2026-12-08 13:03"
+  },
+  {
+    "headline": "Latest news bulletin | December 8th, 2026 – Midday",
+    "headline_fi": "Latest news bulletin | December 8th, 2026 – Midday",
+    "link": "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-midday",
+    "source": "Euronews",
+    "pub": "2026-12-08 13:00"
+  },
+  {
+    "headline": "Opinion poll across EU: Trump, Putin, Netanyahu among the least popular leaders",
+    "headline_fi": "Opinion poll across EU: Trump, Putin, Netanyahu among the least popular leaders",
+    "link": "https://www.france24.com/en/video/20261208-opinion-poll-across-eu-trump-putin-netanyahu-among-the-least-popular-leaders",
+    "source": "France 24",
+    "pub": "2026-12-08 12:59"
+  },
+  {
+    "headline": "Doomsd-AI? Marvel chief Kevin Feige: 'No interest in AI' but doesn't rule out possibilities",
+    "headline_fi": "Doomsd-AI? Marvel chief Kevin Feige: 'No interest in AI' but doesn't rule out possibilities",
+    "link": "https://www.euronews.com/2026/12/08/doomsd-ai-marvel-chief-kevin-feige-no-interest-in-ai-but-doesnt-rule-out-possibilities",
+    "source": "Euronews",
+    "pub": "2026-12-08 12:55"
+  },
+  {
+    "headline": "Who is Ulrich Siegmund, the man at the forefront of Germany's far-right surge",
+    "headline_fi": "Who is Ulrich Siegmund, the man at the forefront of Germany's far-right surge",
+    "link": "https://www.france24.com/en/video/20261208-who-is-ulrich-siegmund-the-man-at-the-forefront-of-germany-s-far-right-surge",
+    "source": "France 24",
+    "pub": "2026-12-08 12:54"
+  },
+  {
+    "headline": "Pakistan launches deadly strikes on Afghan border site after mine attack",
+    "headline_fi": "Pakistan launches deadly strikes on Afghan border site after mine attack",
+    "link": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site",
+    "source": "France 24",
+    "pub": "2026-12-08 12:51"
+  },
+  {
+    "headline": "Australian police charge accountant with spying for China",
+    "headline_fi": "Australian police charge accountant with spying for China",
+    "link": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-08 12:45"
+  },
+  {
+    "headline": "Airline profits set to plunge despite passenger traffic rebound",
+    "headline_fi": "Airline profits set to plunge despite passenger traffic rebound",
+    "link": "https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound",
+    "source": "Euronews",
+    "pub": "2026-12-08 12:41"
+  },
+  {
+    "headline": "EU brings Amazon and Microsoft cloud services under Big Tech rules",
+    "headline_fi": "EU brings Amazon and Microsoft cloud services under Big Tech rules",
+    "link": "https://www.euronews.com/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-big-tech-rules",
+    "source": "Euronews",
+    "pub": "2026-12-08 12:26"
+  },
+  {
+    "headline": "Belgian Health Minister sees 'no link' between US and EU drug prices as Trump suggests",
+    "headline_fi": "Belgian Health Minister sees 'no link' between US and EU drug prices as Trump suggests",
+    "link": "https://www.euronews.com/video/2026/12/08/belgian-health-minister-sees-no-link-between-us-and-eu-drug-prices-as-trump-suggests",
+    "source": "Euronews",
+    "pub": "2026-12-08 12:15"
+  },
+  {
+    "headline": "Trump says Zelenskyy will get G20 invitation 'if he ends the war'",
+    "headline_fi": "Trump says Zelenskyy will get G20 invitation 'if he ends the war'",
+    "link": "https://www.euronews.com/2026/12/08/trump-says-zelenskyy-will-get-g20-invitation-if-he-ends-the-war",
+    "source": "Euronews",
+    "pub": "2026-12-08 12:07"
+  },
+  {
+    "headline": "UK social media ban for children starts in May 2027: What changes?",
+    "headline_fi": "UK social media ban for children starts in May 2027: What changes?",
+    "link": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-children-starts-in-may-2027-what-changes",
+    "source": "Euronews",
+    "pub": "2026-12-08 12:05"
+  },
+  {
+    "headline": "EU nimmt Cloud-Sparten von Amazon und Microsoft in Digital Markets Act auf",
+    "headline_fi": "EU nimmt Cloud-Sparten von Amazon und Microsoft in Digital Markets Act auf",
+    "link": "https://www.politico.eu/article/eu-nimmt-cloud-sparten-von-amazon-und-microsoft-in-digital-markets-act-auf/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 11:53"
+  },
+  {
+    "headline": "Eisenkot-led government 'by no means in the bag,' says former Israeli spokesperson Eylon Levi",
+    "headline_fi": "Eisenkot-led government 'by no means in the bag,' says former Israeli spokesperson Eylon Levi",
+    "link": "https://www.euronews.com/video/2026/12/08/eisenkot-led-government-by-no-means-in-the-bag-says-former-israeli-spokesperson-eylon-levi",
+    "source": "Euronews",
+    "pub": "2026-12-08 11:45"
+  },
+  {
+    "headline": "Flight MH370 still a 'needle in a haystack,' says travel expert Eoghan Corry as authorities resume search",
+    "headline_fi": "Flight MH370 still a 'needle in a haystack,' says travel expert Eoghan Corry as authorities resume search",
+    "link": "https://www.euronews.com/video/2026/12/08/flight-mh370-still-a-needle-in-a-haystack-says-travel-expert-eoghan-corry-as-authorities-r",
+    "source": "Euronews",
+    "pub": "2026-12-08 11:39"
+  },
+  {
+    "headline": "European far-right masks 'language of disintegration' to sanitise political programmes, says political analyst",
+    "headline_fi": "European far-right masks 'language of disintegration' to sanitise political programmes, says political analyst",
+    "link": "https://www.euronews.com/video/2026/12/08/european-far-right-masks-language-of-disintegration-to-sanitise-political-programmes-says-",
+    "source": "Euronews",
+    "pub": "2026-12-08 11:37"
+  },
+  {
+    "headline": "Germany’s far right fails to win state government vote on first ballot",
+    "headline_fi": "Germany’s far right fails to win state government vote on first ballot",
+    "link": "https://www.politico.eu/article/germanys-far-right-fails-to-win-state-government-vote/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 11:31"
+  },
+  {
+    "headline": "US ambassador defends Polish president over Hanukkah row",
+    "headline_fi": "US ambassador defends Polish president over Hanukkah row",
+    "link": "https://www.euronews.com/2026/12/08/us-ambassador-defends-polish-president-over-hanukkah-row",
+    "source": "Euronews",
+    "pub": "2026-12-08 11:28"
+  },
+  {
+    "headline": "France’s divided left risks propelling far-right Le Pen to presidency",
+    "headline_fi": "France’s divided left risks propelling far-right Le Pen to presidency",
+    "link": "https://www.france24.com/en/france/20261208-france-divided-left-risks-propelling-far-right-le-pen-to-presidency",
+    "source": "France 24",
+    "pub": "2026-12-08 11:21"
+  },
+  {
+    "headline": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+    "headline_fi": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+    "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-08 11:14"
+  },
+  {
+    "headline": "The hidden and deadly obstacle to Syria's recovery",
+    "headline_fi": "The hidden and deadly obstacle to Syria's recovery",
+    "link": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery",
+    "source": "Euronews",
+    "pub": "2026-12-08 11:11"
+  },
+  {
+    "headline": "Portuguese police foil plot to smuggle three tonnes of cocaine in ambulances",
+    "headline_fi": "Portuguese police foil plot to smuggle three tonnes of cocaine in ambulances",
+    "link": "https://www.euronews.com/2026/12/08/portuguese-police-foil-plot-to-smuggle-three-tonnes-of-cocaine-in-ambulances",
+    "source": "Euronews",
+    "pub": "2026-12-08 11:01"
+  },
+  {
+    "headline": "French police arrest six teenagers in Kylian Mbappe kidnap plot investigation",
+    "headline_fi": "French police arrest six teenagers in Kylian Mbappe kidnap plot investigation",
+    "link": "https://www.euronews.com/2026/12/08/french-police-arrest-six-teenagers-in-kylian-mbappe-kidnap-plot-investigation",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:52"
+  },
+  {
+    "headline": "Trump tells Zelenskyy it’s his war to end — and snubs him for the G20",
+    "headline_fi": "Trump tells Zelenskyy it’s his war to end — and snubs him for the G20",
+    "link": "https://www.politico.eu/article/donald-trump-volodymyr-zelenskyy-g20-snub-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 10:48"
+  },
+  {
+    "headline": "Far-right AfD's Ulrich Siegmund wins election as premier in German state of Saxony-Anhalt",
+    "headline_fi": "Far-right AfD's Ulrich Siegmund wins election as premier in German state of Saxony-Anhalt",
+    "link": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:48"
+  },
+  {
+    "headline": "'Ingenious' or 'low effort'? Banksy pays tribute to Michael Caine in new artwork in London",
+    "headline_fi": "'Ingenious' or 'low effort'? Banksy pays tribute to Michael Caine in new artwork in London",
+    "link": "https://www.euronews.com/2026/12/08/ingenious-or-low-effort-banksy-pays-tribute-to-michael-caine-in-new-artwork-in-london",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:41"
+  },
+  {
+    "headline": "Germany: Hundreds rally against prospect of first AfD-led state government",
+    "headline_fi": "Germany: Hundreds rally against prospect of first AfD-led state government",
+    "link": "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:39"
+  },
+  {
+    "headline": "Will it really cost £39bn to fix parliament?",
+    "headline_fi": "Will it really cost £39bn to fix parliament?",
+    "link": "https://www.politico.eu/podcast/politics-at-sam-and-annes/will-it-really-cost-39bn-to-fix-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 10:34"
+  },
+  {
+    "headline": "China says it backs global framework for AI safety",
+    "headline_fi": "China says it backs global framework for AI safety",
+    "link": "https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:30"
+  },
+  {
+    "headline": "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
+    "headline_fi": "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
+    "link": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt",
+    "source": "France 24",
+    "pub": "2026-12-08 10:10"
+  },
+  {
+    "headline": "QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets",
+    "headline_fi": "QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets",
+    "link": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:06"
+  },
+  {
+    "headline": "UK youth social media ban set to start in May",
+    "headline_fi": "UK youth social media ban set to start in May",
+    "link": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-08 10:04"
+  },
+  {
+    "headline": "Turkic states launch trade platform and expand investment ties at Baku summit",
+    "headline_fi": "Turkic states launch trade platform and expand investment ties at Baku summit",
+    "link": "https://www.euronews.com/2026/12/08/turkic-states-launch-trade-platform-and-expand-investment-ties-at-baku-summit",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:02"
+  },
+  {
+    "headline": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
+    "headline_fi": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
+    "link": "https://www.euronews.com/video/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant",
+    "source": "Euronews",
+    "pub": "2026-12-08 10:02"
+  },
+  {
+    "headline": "EU brings Amazon and Microsoft cloud businesses under its Big Tech law",
+    "headline_fi": "EU brings Amazon and Microsoft cloud businesses under its Big Tech law",
+    "link": "https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 10:00"
+  },
+  {
+    "headline": "Escaped tiger T37 prompts school closures and stay indoors orders in south India",
+    "headline_fi": "Escaped tiger T37 prompts school closures and stay indoors orders in south India",
+    "link": "https://www.euronews.com/2026/12/08/escaped-tiger-t37-prompts-school-closures-and-stay-indoors-orders-in-south-india",
+    "source": "Euronews",
+    "pub": "2026-12-08 09:43"
+  },
+  {
+    "headline": "Japan's revised GDP shows economy contracted in third quarter",
+    "headline_fi": "Japan's revised GDP shows economy contracted in third quarter",
+    "link": "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter",
+    "source": "Euronews",
+    "pub": "2026-12-08 09:35"
+  },
+  {
+    "headline": "All eyes on Magdeburg as the AfD eyes its first state",
+    "headline_fi": "All eyes on Magdeburg as the AfD eyes its first state",
+    "link": "https://www.euronews.com/2026/12/08/all-eyes-on-magdeburg-as-the-afd-eyes-its-first-state",
+    "source": "Euronews",
+    "pub": "2026-12-08 09:28"
+  },
+  {
+    "headline": "Two years after Assad’s fall, Syrians face rebuilding challenges",
+    "headline_fi": "Two years after Assad’s fall, Syrians face rebuilding challenges",
+    "link": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+    "source": "France 24",
+    "pub": "2026-12-08 09:28"
+  },
+  {
+    "headline": "UK: Burnham and Zelensky play ping pong at Downing Street",
+    "headline_fi": "UK: Burnham and Zelensky play ping pong at Downing Street",
+    "link": "https://www.euronews.com/video/2026/12/08/uk-burnham-and-zelensky-play-ping-pong-at-downing-street",
+    "source": "Euronews",
+    "pub": "2026-12-08 09:20"
+  },
+  {
+    "headline": "Can EU law make European football fairer and keep it competitive?",
+    "headline_fi": "Can EU law make European football fairer and keep it competitive?",
+    "link": "https://www.euronews.com/2026/12/08/can-eu-law-make-european-football-fairerand-keep-it-competitive",
+    "source": "Euronews",
+    "pub": "2026-12-08 09:15"
+  },
+  {
+    "headline": "Europe Today: Gadi Eisenkot wants to broaden coalition in Israel",
+    "headline_fi": "Europe Today: Gadi Eisenkot wants to broaden coalition in Israel",
+    "link": "https://www.euronews.com/2026/12/08/europe-today-gadi-eisenkot-wants-to-broaden-coalition-in-israel",
+    "source": "Euronews",
+    "pub": "2026-12-08 09:02"
+  },
+  {
+    "headline": "Moment French billionaire Vincent Bolloré is slapped outside Paris court",
+    "headline_fi": "Moment French billionaire Vincent Bolloré is slapped outside Paris court",
+    "link": "https://www.euronews.com/video/2026/12/08/moment-french-billionaire-vincent-bollore-is-slapped-outside-paris-court",
+    "source": "Euronews",
+    "pub": "2026-12-08 08:48"
+  },
+  {
+    "headline": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
+    "headline_fi": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
+    "link": "https://www.euronews.com/2026/12/08/belgian-police-put-convict-who-swapped-clothes-with-daughter-to-escape-prison-on-most-want",
+    "source": "Euronews",
+    "pub": "2026-12-08 08:46"
+  },
+  {
+    "headline": "Trump threatens Ukraine aid cuts if US government shuts down",
+    "headline_fi": "Trump threatens Ukraine aid cuts if US government shuts down",
+    "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-08 06:53"
+  },
+  {
+    "headline": "Cruise: A driving force  in Europe’s blue economy",
+    "headline_fi": "Cruise: A driving force  in Europe’s blue economy",
+    "link": "https://www.politico.eu/sponsored-content/cruise-a-driving-force-in-europes-blue-economy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-08 06:00"
+  },
+  {
     "headline": "French billionaire Vincent Bollore slapped at opening of graft trial",
-    "headline_fi": "Ranskalainen miljardööri Vincent Bollore sai iskuja siirrännäisen oikeudenkäynnin avauksessa",
+    "headline_fi": "French billionaire Vincent Bollore slapped at opening of graft trial",
     "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-08 04:41"
   },
   {
-    "headline": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
-    "headline_fi": "Nvidia suostui julkistamattomiin Kiinan ehtoihin avainteknologian turvaamiseksi",
-    "link": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
-    "source": "France 24",
-    "pub": "2026-12-08 03:52"
-  },
-  {
-    "headline": "UK sets May 2027 start date for sweeping social media ban on under-16s",
-    "headline_fi": "Iso-Britannia asetti toukokuulle 2027 alkamispäivän alle 16-vuotiaiden sosiaalisen median kiellolle",
-    "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
-    "source": "France 24",
-    "pub": "2026-12-08 00:52"
-  },
-  {
-    "headline": "NASA’s Roman Space Telescope reveals the universe in first images",
-    "headline_fi": "NASAn roomalainen avaruusteleskooppi paljastaa maailmankaikkeuden ensimmäisissä kuvissa",
-    "link": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
-    "source": "France 24",
-    "pub": "2026-12-08 00:38"
-  },
-  {
-    "headline": "The UK social media ban kicks in on May 26. Here’s what to expect.",
-    "headline_fi": "Yhdistyneen kuningaskunnan sosiaalisen median kielto astuu voimaan 26. toukokuuta. Tässä on mitä odottaa.",
-    "link": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-08 00:30"
-  },
-  {
-    "headline": "What's behind growing warnings about AI and quantum risks?",
-    "headline_fi": "Mikä on lisääntyvien tekoäly- ja kvanttiriskejä koskevien varoitusten takana?",
-    "link": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
-    "source": "France 24",
-    "pub": "2026-12-08 00:19"
-  },
-  {
-    "headline": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
-    "headline_fi": "Ultraortodoksisten sotilaallisten vapautusten vaatimus asettaa Eisenkotin sidoksiin",
-    "link": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
-    "source": "France 24",
-    "pub": "2026-12-08 00:07"
-  },
-  {
-    "headline": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
-    "headline_fi": "Ultraortodoksisten sotilaallisten vapautusten vaatimus asettaa Eisenkotin sidoksiin",
-    "link": "https://www.france24.com/en/military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
-    "source": "France 24",
-    "pub": "2026-12-08 00:05"
-  },
-  {
-    "headline": "Macron to confirm eight new reactors amid debate over France's nuclear revival",
-    "headline_fi": "Macron vahvistaa kahdeksan uutta reaktoria keskellä keskustelua Ranskan ydinvoiman elvyttämisestä",
-    "link": "https://www.euronews.com/2026/12/07/macron-to-confirm-eight-new-reactors-amid-debate-over-frances-nuclear-revival",
-    "source": "Euronews",
-    "pub": "2026-12-07 23:49"
-  },
-  {
-    "headline": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-    "headline_fi": "Zelenski: Venäjä on nyt heikoimmillaan taistelukentällä vuosiin, kun Britannia lupaa pitkän kantaman ohjuksia",
-    "link": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
-    "source": "France 24",
-    "pub": "2026-12-07 23:44"
-  },
-  {
-    "headline": "Three teens indicted over killing of Chinese chef in New York",
-    "headline_fi": "Kolme teiniä syytteeseen kiinalaisen kokin murhasta New Yorkissa",
-    "link": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
-    "source": "France 24",
-    "pub": "2026-12-07 23:19"
-  },
-  {
-    "headline": "Trump threatens troop and Ukraine cuts if US government shuts down",
-    "headline_fi": "Trump uhkaa joukkoja ja Ukrainaa leikkaamalla, jos Yhdysvaltain hallitus suljetaan",
-    "link": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
-    "source": "Euronews",
-    "pub": "2026-12-07 22:39"
-  },
-  {
     "headline": "Audi greenlights US plant amid German auto sector woes",
-    "headline_fi": "Audi palaa yhdysvaltalaiseen tehtaaseen Saksan autoalan vaikeuksien keskellä",
+    "headline_fi": "Audi greenlights US plant amid German auto sector woes",
     "link": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-07 22:07"
-  },
-  {
-    "headline": "Putting words in their mouth: how far will Russia go after fake Burnham-Macron transcript?",
-    "headline_fi": "Sanojen laittaminen suuhunsa: kuinka pitkälle Venäjä menee väärennetyn Burnham-Macronin transkriptin jälkeen?",
-    "link": "https://www.france24.com/en/tv-shows/the-debate/20261207-putting-words-in-their-mouth-how-far-will-russia-go-after-fake-burnham-macron-transcript",
-    "source": "France 24",
-    "pub": "2026-12-07 21:49"
-  },
-  {
-    "headline": "Notre-Dame's new stained glass windows 'seen as a legacy of Emmanuel Macron'",
-    "headline_fi": "Notre-Damen uudet lasimaalaukset \"nähdään Emmanuel Macronin perintönä\"",
-    "link": "https://www.france24.com/en/video/20261207-notre-dame-s-new-stained-glass-windows-seen-as-a-legacy-of-emmanuel-macron",
-    "source": "France 24",
-    "pub": "2026-12-07 21:36"
-  },
-  {
-    "headline": "Andy Burnham changes his phone number on security advice",
-    "headline_fi": "Andy Burnham vaihtaa puhelinnumeroaan turvallisuusneuvoista",
-    "link": "https://www.politico.eu/article/andy-burnham-changes-his-phone-number-on-security-advice/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-07 21:05"
-  },
-  {
-    "headline": "'Open political confrontation between Hezbollah and the Lebanese government'",
-    "headline_fi": "\"Avoin poliittinen vastakkainasettelu Hizbollahin ja Libanonin hallituksen välillä\"",
-    "link": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government",
-    "source": "France 24",
-    "pub": "2026-12-07 20:46"
-  },
-  {
-    "headline": "What is happening to Europe's car industry, and can it be saved?",
-    "headline_fi": "Mitä Euroopan autoteollisuudelle tapahtuu, ja voidaanko se pelastaa?",
-    "link": "https://www.euronews.com/2026/12/07/what-is-happening-to-europes-car-industry-and-can-it-be-saved",
-    "source": "Euronews",
-    "pub": "2026-12-07 20:30"
-  },
-  {
-    "headline": "EU carbon market reform survives key vote but still faces centre-right rebellion",
-    "headline_fi": "EU:n hiilimarkkinauudistus selviää keskeisistä äänestyksistä, mutta kohtaa edelleen keskustaoikeiston kapinaa",
-    "link": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion",
-    "source": "Euronews",
-    "pub": "2026-12-07 20:30"
-  },
-  {
-    "headline": "Ukraine peace talks ‘stuck’ due to Russia, Rutte says",
-    "headline_fi": "Ukrainan rauhanneuvottelut \"jumittuivat\" Venäjän takia, Rutte sanoo",
-    "link": "https://www.politico.eu/article/ukraine-peace-talks-stuck-due-russia-nato-rutte-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-07 20:21"
-  },
-  {
-    "headline": "UK to provide Ukraine with 'significant' new package of Storm Shadow missiles",
-    "headline_fi": "UK to provide Ukraine with 'significant' new package of Storm Shadow missiles",
-    "link": "https://www.euronews.com/2026/12/07/uk-to-provide-ukraine-with-significant-new-package-of-storm-shadow-missiles",
-    "source": "Euronews",
-    "pub": "2026-12-07 20:14"
-  },
-  {
-    "headline": "Zelenskyy declines to call Trump his ‘friend’",
-    "headline_fi": "Zelenskyy declines to call Trump his ‘friend’",
-    "link": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-declines-to-call-us-donald-trump-his-friend/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-07 20:01"
-  },
-  {
-    "headline": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
-    "headline_fi": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
-    "link": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans",
-    "source": "Euronews",
-    "pub": "2026-12-07 19:32"
   },
   {
     "headline": "China condemns killing of immigrant chef Liang Jie Cai in New York",
@@ -166,118 +593,6 @@
     "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-07 19:27"
-  },
-  {
-    "headline": "La Scala opens season with Verdi's Otello as Chung debuts as music director",
-    "headline_fi": "La Scala opens season with Verdi's Otello as Chung debuts as music director",
-    "link": "https://www.euronews.com/2026/12/07/la-scala-opens-season-with-verdis-otello-as-chung-debuts-as-music-director",
-    "source": "Euronews",
-    "pub": "2026-12-07 19:02"
-  },
-  {
-    "headline": "Latest news bulletin | December 7th, 2026 – Evening",
-    "headline_fi": "Latest news bulletin | December 7th, 2026 – Evening",
-    "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening",
-    "source": "Euronews",
-    "pub": "2026-12-07 19:00"
-  },
-  {
-    "headline": "Europe Tonight: Europe's shifting right wing, Israel's political turning point and orbital AI ambitions",
-    "headline_fi": "Europe Tonight: Europe's shifting right wing, Israel's political turning point and orbital AI ambitions",
-    "link": "https://www.euronews.com/2026/12/07/europe-tonight-european-right-wing-shifts-israeli-political-turning-point-and-orbital-ai-a",
-    "source": "Euronews",
-    "pub": "2026-12-07 18:59"
-  },
-  {
-    "headline": "Interdiction de dénuder avec l’IA : pourquoi la loi européenne n’est pas si simple à appliquer",
-    "headline_fi": "Interdiction de dénuder avec l’IA : pourquoi la loi européenne n’est pas si simple à appliquer",
-    "link": "https://www.politico.eu/article/interdiction-de-denuder-avec-lia-pourquoi-la-loi-europeenne-nest-pas-si-simple-a-appliquer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-07 18:41"
-  },
-  {
-    "headline": "‘€1.2 trillion of economic potential’: Meet the most powerful woman in European tech",
-    "headline_fi": "‘€1.2 trillion of economic potential’: Meet the most powerful woman in European tech",
-    "link": "https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech",
-    "source": "Euronews",
-    "pub": "2026-12-07 18:41"
-  },
-  {
-    "headline": "Israel: Who is Gadi Eisenkot?",
-    "headline_fi": "Israel: Who is Gadi Eisenkot?",
-    "link": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
-    "source": "France 24",
-    "pub": "2026-12-07 18:27"
-  },
-  {
-    "headline": "UN increases its warnings over AI, including biological warfare threat",
-    "headline_fi": "UN increases its warnings over AI, including biological warfare threat",
-    "link": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-    "source": "Euronews",
-    "pub": "2026-12-07 18:26"
-  },
-  {
-    "headline": "Le Pen-Meloni ou les limites d’un rapprochement",
-    "headline_fi": "Le Pen-Meloni ou les limites d’un rapprochement",
-    "link": "https://www.politico.eu/podcast/playbook-paris-podcast/le-pen-meloni-ou-les-limites-dun-rapprochement/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-07 18:24"
-  },
-  {
-    "headline": "'The ground on which we operate is shifting', says ECB nominee De Cos at hearing",
-    "headline_fi": "'The ground on which we operate is shifting', says ECB nominee De Cos at hearing",
-    "link": "https://www.euronews.com/2026/12/07/the-ground-on-which-we-operate-is-shifting-says-ecb-nominee-de-cos-at-hearing",
-    "source": "Euronews",
-    "pub": "2026-12-07 18:12"
-  },
-  {
-    "headline": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
-    "headline_fi": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
-    "link": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
-    "source": "France 24",
-    "pub": "2026-12-07 18:10"
-  },
-  {
-    "headline": "Nouvelle Vague's date with Depeche Mode",
-    "headline_fi": "Nouvelle Vague's date with Depeche Mode",
-    "link": "https://www.france24.com/en/tv-shows/arts24/20261207-nouvelle-vague-s-date-with-depeche-mode",
-    "source": "France 24",
-    "pub": "2026-12-07 18:10"
-  },
-  {
-    "headline": "Counter terror police investigating after 'suspicious package' sent to UK military barracks",
-    "headline_fi": "Counter terror police investigating after 'suspicious package' sent to UK military barracks",
-    "link": "https://www.euronews.com/2026/12/07/counter-terror-police-investigating-after-suspicious-package-sent-to-uk-military-barracks",
-    "source": "Euronews",
-    "pub": "2026-12-07 18:08"
-  },
-  {
-    "headline": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-    "headline_fi": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-    "link": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria",
-    "source": "France 24",
-    "pub": "2026-12-07 18:01"
-  },
-  {
-    "headline": "Controversial new Notre-Dame windows unveiled in Paris",
-    "headline_fi": "Controversial new Notre-Dame windows unveiled in Paris",
-    "link": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
-    "source": "France 24",
-    "pub": "2026-12-07 17:59"
-  },
-  {
-    "headline": "Heavy rains in Ecuador unleash deadly landslide and floods",
-    "headline_fi": "Heavy rains in Ecuador unleash deadly landslide and floods",
-    "link": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
-    "source": "France 24",
-    "pub": "2026-12-07 17:56"
-  },
-  {
-    "headline": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
-    "headline_fi": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
-    "link": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing",
-    "source": "France 24",
-    "pub": "2026-12-07 17:55"
   },
   {
     "headline": "Will Balochistan militancy harm Pakistan's foreign investment push?",
@@ -294,104 +609,6 @@
     "pub": "2026-12-07 17:49"
   },
   {
-    "headline": "Meta startet KI-Assistent Muse in der EU",
-    "headline_fi": "Meta startet KI-Assistent Muse in der EU",
-    "link": "https://www.politico.eu/article/meta-startet-ki-assistent-muse-in-der-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-07 17:21"
-  },
-  {
-    "headline": "French billionaire Vincent Bolloré slapped on way into corruption trial",
-    "headline_fi": "French billionaire Vincent Bolloré slapped on way into corruption trial",
-    "link": "https://www.euronews.com/2026/12/07/french-billionaire-vincent-bollore-slapped-on-way-into-corruption-trial",
-    "source": "Euronews",
-    "pub": "2026-12-07 17:11"
-  },
-  {
-    "headline": "No cash for slop: YouTube to demonetize AI-generated music",
-    "headline_fi": "No cash for slop: YouTube to demonetize AI-generated music",
-    "link": "https://www.euronews.com/2026/12/07/no-cash-for-slop-youtube-to-demonetize-ai-generated-music",
-    "source": "Euronews",
-    "pub": "2026-12-07 17:07"
-  },
-  {
-    "headline": "Bitcoin and banks face AI encryption threat: Which assets are most at risk?",
-    "headline_fi": "Bitcoin and banks face AI encryption threat: Which assets are most at risk?",
-    "link": "https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk",
-    "source": "Euronews",
-    "pub": "2026-12-07 17:07"
-  },
-  {
-    "headline": "Europe's right gathers in Rome as Italy showcases the Meloni model",
-    "headline_fi": "Europe's right gathers in Rome as Italy showcases the Meloni model",
-    "link": "https://www.euronews.com/2026/12/07/europes-right-gathers-in-rome-as-italy-showcases-the-meloni-model",
-    "source": "Euronews",
-    "pub": "2026-12-07 16:57"
-  },
-  {
-    "headline": "EU dangles security architecture to draw Russia into peace talks",
-    "headline_fi": "EU dangles security architecture to draw Russia into peace talks",
-    "link": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
-    "source": "Euronews",
-    "pub": "2026-12-07 16:57"
-  },
-  {
-    "headline": "Israelis react as Eisenkot forms new government to replace Netanyahu",
-    "headline_fi": "Israelis react as Eisenkot forms new government to replace Netanyahu",
-    "link": "https://www.euronews.com/video/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu",
-    "source": "Euronews",
-    "pub": "2026-12-07 16:53"
-  },
-  {
-    "headline": "Vincent Bolloré: French media tycoon slapped while entering court",
-    "headline_fi": "Vincent Bolloré: French media tycoon slapped while entering court",
-    "link": "https://www.france24.com/en/video/20261207-vincent-bollor%C3%A9-french-media-tycoon-slapped-while-entering-court",
-    "source": "France 24",
-    "pub": "2026-12-07 16:52"
-  },
-  {
-    "headline": "'Ukraine has to have its own, on-the-ground independent voice': The Kyiv Independent",
-    "headline_fi": "'Ukraine has to have its own, on-the-ground independent voice': The Kyiv Independent",
-    "link": "https://www.france24.com/en/tv-shows/perspective/20261207-ukraine-has-to-have-its-own-on-the-ground-independent-voice-the-kyiv-independent",
-    "source": "France 24",
-    "pub": "2026-12-07 16:48"
-  },
-  {
-    "headline": "AI benefits for businesses: Where in Europe are they most visible so far, and what are they?",
-    "headline_fi": "AI benefits for businesses: Where in Europe are they most visible so far, and what are they?",
-    "link": "https://www.euronews.com/2026/12/07/ai-benefits-for-businesses-where-in-europe-are-they-most-visible-so-far-and-what-are-they",
-    "source": "Euronews",
-    "pub": "2026-12-07 16:36"
-  },
-  {
-    "headline": "Dozens displaced and 18 injured after flash floods hit Portugal's Azores islands",
-    "headline_fi": "Dozens displaced and 18 injured after flash floods hit Portugal's Azores islands",
-    "link": "https://www.euronews.com/2026/12/07/dozens-displaced-and-18-injured-after-flash-floods-hit-portugals-azores-islands",
-    "source": "Euronews",
-    "pub": "2026-12-07 16:25"
-  },
-  {
-    "headline": "Lugano was a missed opportunity. The OSCE needs a Chair, and Azerbaijan deserves a hearing",
-    "headline_fi": "Lugano was a missed opportunity. The OSCE needs a Chair, and Azerbaijan deserves a hearing",
-    "link": "https://www.euronews.com/2026/12/07/lugano-was-a-missed-opportunity-the-osce-needs-a-chair-and-azerbaijan-deserves-a-hearing",
-    "source": "Euronews",
-    "pub": "2026-12-07 16:20"
-  },
-  {
-    "headline": "Qatar launches Rubaiya 2026, its inaugural international contemporary art quadrennial",
-    "headline_fi": "Qatar launches Rubaiya 2026, its inaugural international contemporary art quadrennial",
-    "link": "https://www.euronews.com/2026/12/07/qatar-launches-rubaiya-2026-its-inaugural-international-contemporary-art-quadrennial",
-    "source": "Euronews",
-    "pub": "2026-12-07 16:00"
-  },
-  {
-    "headline": "Black Sea is now 'a theatre of military activity,' Bulgarian foreign minister tells Euronews",
-    "headline_fi": "Black Sea is now 'a theatre of military activity,' Bulgarian foreign minister tells Euronews",
-    "link": "https://www.euronews.com/2026/12/07/black-sea-is-now-a-theatre-of-military-activity-bulgarian-foreign-minister-tells-euronews",
-    "source": "Euronews",
-    "pub": "2026-12-07 15:58"
-  },
-  {
     "headline": "Far-right AfD takes aim at Germany's Holocaust remembrance culture",
     "headline_fi": "Far-right AfD takes aim at Germany's Holocaust remembrance culture",
     "link": "https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-all-1573-rdf",
@@ -399,207 +616,11 @@
     "pub": "2026-12-07 15:58"
   },
   {
-    "headline": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
-    "headline_fi": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
-    "link": "https://www.euronews.com/video/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack",
-    "source": "Euronews",
-    "pub": "2026-12-07 15:48"
-  },
-  {
-    "headline": "Hezbollah supporters block Beirut roads for sixth consecutive day amid rising tensions",
-    "headline_fi": "Hezbollah supporters block Beirut roads for sixth consecutive day amid rising tensions",
-    "link": "https://www.euronews.com/video/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions",
-    "source": "Euronews",
-    "pub": "2026-12-07 15:32"
-  },
-  {
-    "headline": "Taliban crackdown forces Afghan women into informal jobs",
-    "headline_fi": "Taliban crackdown forces Afghan women into informal jobs",
-    "link": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 15:15"
-  },
-  {
-    "headline": "Germany-China diplomacy stuck on trade tensions, Russia support",
-    "headline_fi": "Germany-China diplomacy stuck on trade tensions, Russia support",
-    "link": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 15:09"
-  },
-  {
-    "headline": "Russia attacked global security in Europe and Middle East, Ukrainian deputy FM tells Euronews",
-    "headline_fi": "Russia attacked global security in Europe and Middle East, Ukrainian deputy FM tells Euronews",
-    "link": "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone",
-    "source": "Euronews",
-    "pub": "2026-12-07 15:03"
-  },
-  {
-    "headline": "Malaysia begins repatriating Myanmar migrants aboard naval vessels",
-    "headline_fi": "Malaysia begins repatriating Myanmar migrants aboard naval vessels",
-    "link": "https://www.euronews.com/video/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels",
-    "source": "Euronews",
-    "pub": "2026-12-07 15:00"
-  },
-  {
-    "headline": "Nigeria is declared free of Ebola virus, WHO confirms",
-    "headline_fi": "Nigeria is declared free of Ebola virus, WHO confirms",
-    "link": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 14:50"
-  },
-  {
-    "headline": "UN report reveals how Russia has seized thousands of Ukrainian homes",
-    "headline_fi": "UN report reveals how Russia has seized thousands of Ukrainian homes",
-    "link": "https://www.euronews.com/2026/12/07/un-report-reveals-how-russia-has-seized-thousands-of-ukrainian-homes",
-    "source": "Euronews",
-    "pub": "2026-12-07 14:47"
-  },
-  {
-    "headline": "Exclusive: Socialists put brakes on Hungary's bid to end EU rule-of-law scrutiny",
-    "headline_fi": "Exclusive: Socialists put brakes on Hungary's bid to end EU rule-of-law scrutiny",
-    "link": "https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny",
-    "source": "Euronews",
-    "pub": "2026-12-07 14:37"
-  },
-  {
-    "headline": "Zelenskyy: US 'can stop' war in Ukraine by putting pressure on Russia",
-    "headline_fi": "Zelenskyy: US 'can stop' war in Ukraine by putting pressure on Russia",
-    "link": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
-    "source": "Euronews",
-    "pub": "2026-12-07 14:26"
-  },
-  {
-    "headline": "'I’m thinking about it': Denis Villeneuve on casting Florence Pugh in the new James Bond film",
-    "headline_fi": "'I’m thinking about it': Denis Villeneuve on casting Florence Pugh in the new James Bond film",
-    "link": "https://www.euronews.com/2026/12/07/im-thinking-about-it-denis-villeneuve-on-casting-florence-pugh-in-the-new-james-bond-film",
-    "source": "Euronews",
-    "pub": "2026-12-07 14:20"
-  },
-  {
-    "headline": "EU moves to water down car emissions rules after Franco-German push",
-    "headline_fi": "EU moves to water down car emissions rules after Franco-German push",
-    "link": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push",
-    "source": "Euronews",
-    "pub": "2026-12-07 13:55"
-  },
-  {
-    "headline": "Norway expands Barents Sea drilling zone ban as part of budget compromise",
-    "headline_fi": "Norway expands Barents Sea drilling zone ban as part of budget compromise",
-    "link": "https://www.euronews.com/2026/12/07/norway-expands-barents-sea-drilling-zone-ban-as-part-of-budget-compromise",
-    "source": "Euronews",
-    "pub": "2026-12-07 13:52"
-  },
-  {
-    "headline": "A third term for Metsola? EPP tensions with Socialists and Liberals complicate the race",
-    "headline_fi": "A third term for Metsola? EPP tensions with Socialists and Liberals complicate the race",
-    "link": "https://www.euronews.com/2026/12/07/a-third-term-for-metsola-epp-tensions-with-socialists-and-liberals-complicate-the-race",
-    "source": "Euronews",
-    "pub": "2026-12-07 13:39"
-  },
-  {
-    "headline": "Baku tech innovation summit turns to AI, energy and the future of work",
-    "headline_fi": "Baku tech innovation summit turns to AI, energy and the future of work",
-    "link": "https://www.euronews.com/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work",
-    "source": "Euronews",
-    "pub": "2026-12-07 13:36"
-  },
-  {
-    "headline": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
-    "headline_fi": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
-    "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 13:34"
-  },
-  {
-    "headline": "Debate: Russia and the fake Burnham-Macron phone call",
-    "headline_fi": "Debate: Russia and the fake Burnham-Macron phone call",
-    "link": "https://www.eurotopics.net/en/368343/russia-and-the-fake-burnham-macron-phone-call?pk_campaign=rss-en&pk_kwd=2026-12-07",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "A tightly-run disinformation campaign | Meduza - Russia",
-    "headline_fi": "A tightly-run disinformation campaign | Meduza - Russia",
-    "link": "https://www.eurotopics.net/en/368343/russia-and-the-fake-burnham-macron-phone-call?zitat=368232&pk_campaign=rss-en&pk_kwd=2026-12-07#zitat368232",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "In keeping with Kremlin folklore | The Moscow Times - Russia",
-    "headline_fi": "In keeping with Kremlin folklore | The Moscow Times - Russia",
-    "link": "https://www.eurotopics.net/en/368343/russia-and-the-fake-burnham-macron-phone-call?zitat=368229&pk_campaign=rss-en&pk_kwd=2026-12-07#zitat368229",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "Prepare for attacks to come | Die Zeit - Germany",
-    "headline_fi": "Prepare for attacks to come | Die Zeit - Germany",
-    "link": "https://www.eurotopics.net/en/368343/russia-and-the-fake-burnham-macron-phone-call?zitat=368300&pk_campaign=rss-en&pk_kwd=2026-12-07#zitat368300",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "Debate: Eisenkot faces vote of confidence in Knesset",
-    "headline_fi": "Debate: Eisenkot faces vote of confidence in Knesset",
-    "link": "https://www.eurotopics.net/en/368344/eisenkot-faces-vote-of-confidence-in-knesset?pk_campaign=rss-en&pk_kwd=2026-12-07",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "Bid to rehabilitate Israel | La Repubblica - Italy",
-    "headline_fi": "Bid to rehabilitate Israel | La Repubblica - Italy",
-    "link": "https://www.eurotopics.net/en/368344/eisenkot-faces-vote-of-confidence-in-knesset?zitat=368319&pk_campaign=rss-en&pk_kwd=2026-12-07#zitat368319",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "Debate: Turkey to give up Russian missiles for US jets",
-    "headline_fi": "Debate: Turkey to give up Russian missiles for US jets",
-    "link": "https://www.eurotopics.net/en/368347/turkey-to-give-up-russian-missiles-for-us-jets?pk_campaign=rss-en&pk_kwd=2026-12-07",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "Debate: Bulgaria: thousands without heating or hot water",
-    "headline_fi": "Debate: Bulgaria: thousands without heating or hot water",
-    "link": "https://www.eurotopics.net/en/368345/bulgaria-thousands-without-heating-or-hot-water?pk_campaign=rss-en&pk_kwd=2026-12-07",
-    "source": "Eurotopics",
-    "pub": "2026-12-07 13:17"
-  },
-  {
-    "headline": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
-    "headline_fi": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
-    "link": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 13:07"
-  },
-  {
-    "headline": "Malaysia confirms MH370 search has resumed",
-    "headline_fi": "Malaysia confirms MH370 search has resumed",
-    "link": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 11:35"
-  },
-  {
     "headline": "Germany news: Merz ally warns against backing far right in state vote",
     "headline_fi": "Germany news: Merz ally warns against backing far right in state vote",
     "link": "https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-07 10:45"
-  },
-  {
-    "headline": "India: Supreme Court allows Bilkis Bano to join convicts' appeals",
-    "headline_fi": "India: Supreme Court allows Bilkis Bano to join convicts' appeals",
-    "link": "https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 10:42"
-  },
-  {
-    "headline": "Thailand: PM Anutin faces no-confidence motion",
-    "headline_fi": "Thailand: PM Anutin faces no-confidence motion",
-    "link": "https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-07 10:41"
   },
   {
     "headline": "Some scientists have linked tear gas to reproduction issues",
@@ -1020,20 +1041,6 @@
     "link": "https://www.dw.com/en/germany-news-cologne-court-awards-record-damages-in-catholic-sex-abuse-case/live-80056746?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-26 11:49"
-  },
-  {
-    "headline": "Germany: 2 arrested, suspected of plotting synagogue attack",
-    "headline_fi": "Germany: 2 arrested, suspected of plotting synagogue attack",
-    "link": "https://www.dw.com/en/germany-2-arrested-suspected-of-plotting-synagogue-attack/a-80057715?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-26 11:37"
-  },
-  {
-    "headline": "€561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink",
-    "headline_fi": "€561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink",
-    "link": "https://www.dw.com/en/€561-billion-and-still-not-enough-germany-s-2027-budget-exposes-a-coalition-on-the-brink/a-80052664?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-25 18:06"
   },
   {
     "headline": "German firms eye Africa as global trade shocks hit traditional markets",
