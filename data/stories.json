@@ -1,5 +1,54 @@
 [
   {
+    "headline": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+    "headline_fi": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+    "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+    "source": "France 24",
+    "pub": "2026-12-18 23:37"
+  },
+  {
+    "headline": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+    "headline_fi": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+    "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-18 23:30"
+  },
+  {
+    "headline": "French government passes 2027 budget after surviving all no-confidence votes",
+    "headline_fi": "French government passes 2027 budget after surviving all no-confidence votes",
+    "link": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+    "source": "France 24",
+    "pub": "2026-12-18 22:50"
+  },
+  {
+    "headline": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
+    "headline_fi": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
+    "link": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
+    "source": "France 24",
+    "pub": "2026-12-18 22:40"
+  },
+  {
+    "headline": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+    "headline_fi": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+    "link": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-18 22:39"
+  },
+  {
+    "headline": "Portugal unveils National Integration Plan for migrants with medical tests and voluntary return",
+    "headline_fi": "Portugal unveils National Integration Plan for migrants with medical tests and voluntary return",
+    "link": "https://www.euronews.com/2026/12/18/portugal-unveils-national-integration-plan-for-migrants-with-medical-tests-and-voluntary-r",
+    "source": "Euronews",
+    "pub": "2026-12-18 22:35"
+  },
+  {
+    "headline": "France passes 2027 budget, but specter of financial crisis remains",
+    "headline_fi": "France passes 2027 budget, but specter of financial crisis remains",
+    "link": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-18 22:29"
+  },
+  {
     "headline": "The human cost of India’s growing coal industry",
     "headline_fi": "The human cost of India’s growing coal industry",
     "link": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
@@ -7,9 +56,9 @@
     "pub": "2026-12-18 21:27"
   },
   {
-    "headline": "What'll happen with Epstein files after Congress overrides Trump veto?",
-    "headline_fi": "What'll happen with Epstein files after Congress overrides Trump veto?",
-    "link": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
+    "headline": "What will happen to Epstein files after Congress overrides Trump veto?",
+    "headline_fi": "What will happen to Epstein files after Congress overrides Trump veto?",
+    "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 21:17"
   },
@@ -308,13 +357,6 @@
     "pub": "2026-12-18 13:57"
   },
   {
-    "headline": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-    "headline_fi": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-    "link": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-    "source": "France 24",
-    "pub": "2026-12-18 13:35"
-  },
-  {
     "headline": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
     "headline_fi": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
     "link": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
@@ -439,27 +481,6 @@
     "link": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 13:19"
-  },
-  {
-    "headline": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
-    "headline_fi": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
-    "link": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-    "source": "France 24",
-    "pub": "2026-12-18 13:15"
-  },
-  {
-    "headline": "Mangione faces sentencing over killing of US health care boss",
-    "headline_fi": "Mangione faces sentencing over killing of US health care boss",
-    "link": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-    "source": "France 24",
-    "pub": "2026-12-18 13:12"
-  },
-  {
-    "headline": "France braces for fresh cost-of-living protests last weekend ​before ‌Christmas",
-    "headline_fi": "France braces for fresh cost-of-living protests last weekend ​before ‌Christmas",
-    "link": "https://www.france24.com/en/video/20261218-france-braces-for-fresh-cost-of-living-protests-last-weekend-before-christmas",
-    "source": "France 24",
-    "pub": "2026-12-18 13:11"
   },
   {
     "headline": "Disney and Marvel face further 'Avengers: Doomsday' backlash over monetisation of post-credits scene",
@@ -623,13 +644,6 @@
     "pub": "2026-12-18 10:29"
   },
   {
-    "headline": "Netflix lands US broadcast rights for 2030 and 2034 men's football World Cups",
-    "headline_fi": "Netflix lands US broadcast rights for 2030 and 2034 men's football World Cups",
-    "link": "https://www.euronews.com/2026/12/18/netflix-lands-us-broadcast-rights-for-2030-and-2034-mens-football-world-cups",
-    "source": "Euronews",
-    "pub": "2026-12-18 10:20"
-  },
-  {
     "headline": "India news: West Bengal coal mine blast toll rises to 42",
     "headline_fi": "India news: West Bengal coal mine blast toll rises to 42",
     "link": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
@@ -642,13 +656,6 @@
     "link": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-18 07:00"
-  },
-  {
-    "headline": "US strike kills three 'narco-terrorists' in Caribbean",
-    "headline_fi": "US strike kills three 'narco-terrorists' in Caribbean",
-    "link": "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-18 06:39"
   },
   {
     "headline": "Bundesrat vs. AfD – Kommt jetzt das Verbotsverfahren?",
