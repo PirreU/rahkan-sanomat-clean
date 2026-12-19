@@ -1,5 +1,40 @@
 [
   {
+    "headline": "Chile suspends Anglo American copper mine after pollution spill",
+    "headline_fi": "Chile suspends Anglo American copper mine after pollution spill",
+    "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-19 23:30"
+  },
+  {
+    "headline": "Nigeria faces widespread electricity outage",
+    "headline_fi": "Nigeria faces widespread electricity outage",
+    "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+    "source": "France 24",
+    "pub": "2026-12-19 23:17"
+  },
+  {
+    "headline": "Violence erupts in Tirana as anti-government protesters target ruling party headquarters",
+    "headline_fi": "Violence erupts in Tirana as anti-government protesters target ruling party headquarters",
+    "link": "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters",
+    "source": "Euronews",
+    "pub": "2026-12-19 22:53"
+  },
+  {
+    "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+    "headline_fi": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+    "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-19 22:47"
+  },
+  {
+    "headline": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "headline_fi": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+    "source": "France 24",
+    "pub": "2026-12-19 22:17"
+  },
+  {
     "headline": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
     "headline_fi": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
     "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
@@ -103,6 +138,13 @@
     "link": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves",
     "source": "Euronews",
     "pub": "2026-12-19 17:20"
+  },
+  {
+    "headline": "Small crowds in France defy bans on cost of living protests amid high police presence",
+    "headline_fi": "Small crowds in France defy bans on cost of living protests amid high police presence",
+    "link": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+    "source": "France 24",
+    "pub": "2026-12-19 17:17"
   },
   {
     "headline": "Death toll rises to 19 after migrant boat hits rocks off Italy's Lampedusa Island",
@@ -259,25 +301,11 @@
     "pub": "2026-12-19 12:48"
   },
   {
-    "headline": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-    "headline_fi": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-    "link": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-    "source": "France 24",
-    "pub": "2026-12-19 12:34"
-  },
-  {
     "headline": "Trump administration advances nearly $7 billion in arms sales to Israel",
     "headline_fi": "Trump administration advances nearly $7 billion in arms sales to Israel",
     "link": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
     "source": "Euronews",
     "pub": "2026-12-19 12:22"
-  },
-  {
-    "headline": "France faces a new day of protests amid Christmas shopping rush",
-    "headline_fi": "France faces a new day of protests amid Christmas shopping rush",
-    "link": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
-    "source": "France 24",
-    "pub": "2026-12-19 12:18"
   },
   {
     "headline": "Three ships hit by drones off Romania’s Black Sea coast",
@@ -404,20 +432,6 @@
     "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-19 05:22"
-  },
-  {
-    "headline": "Trump calls Taiwan-made chips 'made in China'",
-    "headline_fi": "Trump calls Taiwan-made chips 'made in China'",
-    "link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-19 02:08"
-  },
-  {
-    "headline": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
-    "headline_fi": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
-    "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-18 23:30"
   },
   {
     "headline": "Portugal unveils National Integration Plan for migrants with medical tests and voluntary return",
