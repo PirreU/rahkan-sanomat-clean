@@ -1,5 +1,33 @@
 [
   {
+    "headline": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+    "headline_fi": "Yhdysvaltain senaatti hyväksyi lait siruviennin kiristämiseksi Nvidia-skandaalin jälkeen",
+    "link": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+    "source": "Euronews",
+    "pub": "2026-12-20 23:44"
+  },
+  {
+    "headline": "Serbia to seek international help over arms factory blast",
+    "headline_fi": "Serbia hakee kansainvälistä apua asetehtaan räjähdyksessä",
+    "link": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-20 23:28"
+  },
+  {
+    "headline": "France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link",
+    "headline_fi": "Ranska perii uuden 1,07 euron veron Pariisin ja CDG:n välisistä lennoista rahoittaakseen CDG Express -junayhteyden",
+    "link": "https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link",
+    "source": "Euronews",
+    "pub": "2026-12-20 22:55"
+  },
+  {
+    "headline": "France: Two teenagers charged over alleged plot to attack LFI HQ",
+    "headline_fi": "Ranska: Kahta teini-ikäistä syytetään väitetystä suunnitelmasta hyökätä LFI:n pääkonttoriin",
+    "link": "https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq",
+    "source": "Euronews",
+    "pub": "2026-12-20 22:48"
+  },
+  {
     "headline": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
     "headline_fi": "Kaksi kuoli sen jälkeen, kun Hizbollah järjesti valtavan Beirutin mielenosoituksen aseistariisuntasuunnitelmista",
     "link": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
@@ -113,28 +141,28 @@
   },
   {
     "headline": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-    "headline_fi": "Yhdysvaltain senaatti vahvisti yli 100 Trump-ehdokasta ennen kuin GOP menettää enemmistön",
+    "headline_fi": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
     "link": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
     "source": "France 24",
     "pub": "2026-12-20 16:28"
   },
   {
     "headline": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
-    "headline_fi": "WHO:n johtaja vierailee ebolasta kärsimään Kongon itäosissa ja vaatii humanitaarisia aselepoa",
+    "headline_fi": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
     "link": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
     "source": "Euronews",
     "pub": "2026-12-20 16:20"
   },
   {
     "headline": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-    "headline_fi": "🔴 Ranskan viranomaiset estivät poliittisiin hahmoihin ja tiedotusvälineisiin kohdistuneen hyökkäyksen, sisäministeri sanoo",
+    "headline_fi": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
     "link": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
     "source": "France 24",
     "pub": "2026-12-20 15:44"
   },
   {
     "headline": "Christmas cheer in Indonesia masks fears for religious freedom",
-    "headline_fi": "Jouluhuuto Indonesiassa peittää uskonnonvapauden pelon",
+    "headline_fi": "Christmas cheer in Indonesia masks fears for religious freedom",
     "link": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
     "source": "France 24",
     "pub": "2026-12-20 15:33"
@@ -292,13 +320,6 @@
     "link": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o",
     "source": "France 24",
     "pub": "2026-12-20 11:54"
-  },
-  {
-    "headline": "Israel PM vows no 'surrender' after violent anti-government protests",
-    "headline_fi": "Israel PM vows no 'surrender' after violent anti-government protests",
-    "link": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-    "source": "France 24",
-    "pub": "2026-12-20 11:52"
   },
   {
     "headline": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
@@ -553,32 +574,11 @@
     "pub": "2026-12-19 11:05"
   },
   {
-    "headline": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-    "headline_fi": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-    "link": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-    "source": "Euronews",
-    "pub": "2026-12-19 10:51"
-  },
-  {
-    "headline": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-    "headline_fi": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-    "link": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
-    "source": "Euronews",
-    "pub": "2026-12-19 10:00"
-  },
-  {
     "headline": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
     "headline_fi": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
     "link": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-19 09:24"
-  },
-  {
-    "headline": "AI use by European businesses is growing fast: Which countries lead and what do firms use it for?",
-    "headline_fi": "AI use by European businesses is growing fast: Which countries lead and what do firms use it for?",
-    "link": "https://www.euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i",
-    "source": "Euronews",
-    "pub": "2026-12-19 09:00"
   },
   {
     "headline": "Ein Spaziergang mit Jette Nietzard",
