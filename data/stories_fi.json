@@ -1,7 +1,7 @@
 [
   {
     "headline": "US Senate passes bills to tighten chip exports after Nvidia scandal",
-    "headline_fi": "Yhdysvaltain senaatti hyväksyi lait siruviennin kiristämiseksi Nvidia-skandaalin jälkeen",
+    "headline_fi": "Yhdysvaltain senaatti hyväksyi lait siruviennin tiukentamiseksi Nvidia-skandaalin jälkeen",
     "link": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
     "source": "Euronews",
     "pub": "2026-12-20 23:44"
@@ -21,8 +21,15 @@
     "pub": "2026-12-20 22:55"
   },
   {
+    "headline": "Investigation reveals French students sent to help Israeli army",
+    "headline_fi": "Tutkinta paljastaa ranskalaisia ​​opiskelijoita auttamaan Israelin armeijaa",
+    "link": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+    "source": "France 24",
+    "pub": "2026-12-20 22:53"
+  },
+  {
     "headline": "France: Two teenagers charged over alleged plot to attack LFI HQ",
-    "headline_fi": "Ranska: Kahta teini-ikäistä syytetään väitetystä suunnitelmasta hyökätä LFI:n pääkonttoriin",
+    "headline_fi": "Ranska: Kahta teini-ikäistä syytetään väitetystä suunnitelmasta hyökätä LFI:n päämajaan",
     "link": "https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq",
     "source": "Euronews",
     "pub": "2026-12-20 22:48"
@@ -71,7 +78,7 @@
   },
   {
     "headline": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
-    "headline_fi": "Thaimaa löytää saarelta yli 120 siirtolaista ihmiskauppatutkinnan laajentuessa",
+    "headline_fi": "Thaimaa löytää saarelta yli 120 siirtolaista ihmissalatutkinnan laajentuessa",
     "link": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
     "source": "Euronews",
     "pub": "2026-12-20 18:42"
@@ -134,7 +141,7 @@
   },
   {
     "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-    "headline_fi": "Ranskalaiset teini-ikäiset pidätettiin Mélenchonin puolueen pääkonttoriin tehdyn terrori-iskun vuoksi",
+    "headline_fi": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
     "link": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-20 16:37"
@@ -315,13 +322,6 @@
     "pub": "2026-12-20 12:02"
   },
   {
-    "headline": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
-    "headline_fi": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
-    "link": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o",
-    "source": "France 24",
-    "pub": "2026-12-20 11:54"
-  },
-  {
     "headline": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
     "headline_fi": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
     "link": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
@@ -481,13 +481,6 @@
     "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-19 18:48"
-  },
-  {
-    "headline": "US retailers pull sex-talking AI toys before Christmas",
-    "headline_fi": "US retailers pull sex-talking AI toys before Christmas",
-    "link": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-19 18:43"
   },
   {
     "headline": "The EU as we know it gone by 2040? A 'plausible' scenario, says Parliament report",
