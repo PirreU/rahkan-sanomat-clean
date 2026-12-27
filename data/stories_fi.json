@@ -1,14 +1,105 @@
 [
   {
-    "headline": "Public health authority withdraws CBD vapes in Logroño after five suspected poisonings",
-    "headline_fi": "Kansanterveysviranomainen poistaa CBD-höyryt Logroñossa viiden epäillyn myrkytyksen jälkeen",
+    "headline": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
+    "headline_fi": "Äänestykset päättyivät Serbian presidentinvaaleissa, ja opiskelijoiden tukemaa ehdokasta pidetään suosikkina",
+    "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+    "source": "France 24",
+    "pub": "2026-12-27 21:33"
+  },
+  {
+    "headline": "Serbia: Voting wraps up as country awaits new president",
+    "headline_fi": "Serbia: Äänestys päättyy, kun maa odottaa uutta presidenttiä",
+    "link": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-27 21:13"
+  },
+  {
+    "headline": "Inside the student movement reshaping Serbia",
+    "headline_fi": "Serbiaa uudelleen muotoilevan opiskelijaliikkeen sisällä",
+    "link": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+    "source": "France 24",
+    "pub": "2026-12-27 21:06"
+  },
+  {
+    "headline": "WWII explosives found in Toruń, Poland; nearly one tonne discovered, residents evacuated",
+    "headline_fi": "Toisen maailmansodan räjähteitä löydettiin Puolan Toruńista;Lähes yksi tonni löydetty, asukkaat evakuoitiin",
+    "link": "https://www.euronews.com/2026/12/27/wwii-explosives-found-in-torun-poland-nearly-one-tonne-discovered-residents-evacuated",
+    "source": "Euronews",
+    "pub": "2026-12-27 21:02"
+  },
+  {
+    "headline": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+    "headline_fi": "VodafoneThree joutui kyberhyökkäyksen kohteeksi, koska Yhdistyneessä kuningaskunnassa on edessään tietoturvaloukkausten ennätysvuosi",
+    "link": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+    "source": "Euronews",
+    "pub": "2026-12-27 20:01"
+  },
+  {
+    "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "headline_fi": "Ukraina iskee Venäjää kotimaisilla ballistisilla ohjuksilla ensimmäistä kertaa",
+    "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-27 19:38"
+  },
+  {
+    "headline": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+    "headline_fi": "Ebola-epidemia vaati yli 7 000 ihmishenkeä lähes 14 000 tapauksesta Kongon demokraattisessa tasavallassa",
+    "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+    "source": "Euronews",
+    "pub": "2026-12-27 19:22"
+  },
+  {
+    "headline": "Cameroon: Many killed in Tiakola concert crush",
+    "headline_fi": "Kamerun: Monia kuoli Tiakolan konserttiihastuksessa",
+    "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-27 19:10"
+  },
+  {
+    "headline": "Latest news bulletin | December 27th, 2026 – Evening",
+    "headline_fi": "Uusin uutistiedote |27. joulukuuta 2026 – ilta",
+    "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
+    "source": "Euronews",
+    "pub": "2026-12-27 19:00"
+  },
+  {
+    "headline": "Hasina faces arrest threat from Bangladeshi government",
+    "headline_fi": "Bangladeshin hallitus uhkaa Hasinaa pidätyksellä",
+    "link": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+    "source": "France 24",
+    "pub": "2026-12-27 17:59"
+  },
+  {
+    "headline": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+    "headline_fi": "Maailmanlaajuiset asuntojen hinnat laskevat – mutta Italia hylkää EU:n trendin viimeisten 15 vuoden aikana",
+    "link": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+    "source": "Euronews",
+    "pub": "2026-12-27 16:58"
+  },
+  {
+    "headline": "At least 21 killed in crowd crush outside stadium ahead of concert in Cameroon",
+    "headline_fi": "Ainakin 21 kuoli yleisön murskauksessa stadionin ulkopuolella ennen konserttia Kamerunissa",
+    "link": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon",
+    "source": "Euronews",
+    "pub": "2026-12-27 16:36"
+  },
+  {
+    "headline": "Spanish public health authority withdraws CBD vapes in Logroño after five suspected poisonings",
+    "headline_fi": "Espanjan kansanterveysviranomainen poistaa CBD-höyryt Logroñossa viiden epäillyn myrkytyksen jälkeen",
     "link": "https://www.euronews.com/2026/12/27/public-health-authority-withdraws-cbd-vapes-in-logrono-after-five-suspected-poisonings",
     "source": "Euronews",
     "pub": "2026-12-27 16:27"
   },
   {
+    "headline": "France designates de Gaulle home a historic monument",
+    "headline_fi": "Ranska nimeää de Gaullen kodin historialliseksi muistomerkiksi",
+    "link": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
+    "source": "France 24",
+    "pub": "2026-12-27 16:21"
+  },
+  {
     "headline": "Germany news: Police probe homophobic attack at Berlin bar",
-    "headline_fi": "Saksan uutiset: Poliisi tutkii homofobista hyökkäystä Berliinin baarissa",
+    "headline_fi": "Saksan uutiset: Poliisi tutki homofobista hyökkäystä Berliinin baarissa",
     "link": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-27 15:53"
@@ -42,7 +133,7 @@
     "pub": "2026-12-27 15:16"
   },
   {
-    "headline": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
+    "headline": "US warship spotted off Cuba, Cuban president promises he will not surrender",
     "headline_fi": "Yhdysvaltain sotalaiva havaittiin Kuuban edustalla, Kuuban presidentti lupaa, ettei hän antaudu",
     "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
     "source": "France 24",
@@ -50,101 +141,94 @@
   },
   {
     "headline": "From Diderot to Dalí, a medieval Auvergne paper mill still handcrafts its sheets",
-    "headline_fi": "Diderotista Dalíin keskiaikainen Auvergnen paperitehdas valmistaa edelleen arkkejaan käsin",
+    "headline_fi": "From Diderot to Dalí, a medieval Auvergne paper mill still handcrafts its sheets",
     "link": "https://www.euronews.com/2026/12/27/from-diderot-to-dali-a-medieval-auvergne-paper-mill-still-handcrafts-its-sheets",
     "source": "Euronews",
     "pub": "2026-12-27 14:33"
   },
   {
     "headline": "Prosecutors release new details after suspected Russian drone crashes in Poland",
-    "headline_fi": "Syyttäjät julkistivat uusia yksityiskohtia epäiltyjen venäläisten lennokkien törmäyksen jälkeen Puolassa",
+    "headline_fi": "Prosecutors release new details after suspected Russian drone crashes in Poland",
     "link": "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland",
     "source": "Euronews",
     "pub": "2026-12-27 14:05"
   },
   {
     "headline": "El Nino to persist well into 2027",
-    "headline_fi": "El Nino jatkuu pitkälle vuoteen 2027",
+    "headline_fi": "El Nino to persist well into 2027",
     "link": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
     "source": "France 24",
     "pub": "2026-12-27 13:17"
   },
   {
     "headline": "Serbia to choose a president",
-    "headline_fi": "Serbia valitsee presidentin",
+    "headline_fi": "Serbia to choose a president",
     "link": "https://www.france24.com/en/serbia-to-choose-a-president",
     "source": "France 24",
     "pub": "2026-12-27 13:16"
   },
   {
     "headline": "Latest news bulletin | December 27th, 2026 – Midday",
-    "headline_fi": "Uusin uutistiedote |27. joulukuuta 2026 – keskipäivä",
+    "headline_fi": "Latest news bulletin | December 27th, 2026 – Midday",
     "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
     "source": "Euronews",
     "pub": "2026-12-27 13:00"
   },
   {
     "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
-    "headline_fi": "Bazar ei enää: Historiallinen Pariisin tavaratalo BHV sulkeutuu lopullisesti",
+    "headline_fi": "Bazar no more: Historic Paris department store BHV shuts for good",
     "link": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
     "source": "France 24",
     "pub": "2026-12-27 12:55"
   },
   {
     "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
-    "headline_fi": "Israel iskee Itä-Libanoniin Hizbollahin johtajan surmattua",
+    "headline_fi": "Israel hits east Lebanon after strike kills Hezbollah leader",
     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-27 12:53"
   },
   {
-    "headline": "Serbians head to the polls as voting gets underway in presidential election",
-    "headline_fi": "Serbia lähtee vaaleihin, kun presidentinvaalien äänestys on käynnissä",
+    "headline": "Polls close in Serbia vote boycotted by Vučić's party after student movement victory",
+    "headline_fi": "Polls close in Serbia vote boycotted by Vučić's party after student movement victory",
     "link": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
     "source": "Euronews",
     "pub": "2026-12-27 12:36"
   },
   {
-    "headline": "At least nine killed in stadium crush before French rapper's Cameroon concert",
-    "headline_fi": "Ainakin yhdeksän kuoli stadionin ihastuksesta ennen ranskalaisen räppärin Kamerunin konserttia",
+    "headline": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
+    "headline_fi": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
     "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
     "source": "France 24",
     "pub": "2026-12-27 12:08"
   },
   {
     "headline": "Prague: Swimmers brave chilly Czech river for a traditional race",
-    "headline_fi": "Praha: Uimarit uskaltavat kylmää Tšekin jokea perinteiseen kilpailuun",
+    "headline_fi": "Prague: Swimmers brave chilly Czech river for a traditional race",
     "link": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
     "source": "France 24",
     "pub": "2026-12-27 11:55"
   },
   {
     "headline": "Israel: Gadi Eisenkot holds emergency meeting",
-    "headline_fi": "Israel: Gadi Eisenkot pitää hätäkokouksen",
+    "headline_fi": "Israel: Gadi Eisenkot holds emergency meeting",
     "link": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
     "source": "France 24",
     "pub": "2026-12-27 11:52"
   },
   {
     "headline": "Pro-Netanyahu supporters clash with police, set fires",
-    "headline_fi": "Netanjahun kannattajat ottivat yhteen poliisin kanssa ja sytyttivät tuleen",
+    "headline_fi": "Pro-Netanyahu supporters clash with police, set fires",
     "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
     "source": "France 24",
     "pub": "2026-12-27 11:51"
   },
   {
     "headline": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
-    "headline_fi": "Etyj pääsi sopimukseen tulevasta puheenjohtajuudesta diplomaattisen umpikujan jälkeen",
+    "headline_fi": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
     "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
     "source": "Euronews",
     "pub": "2026-12-27 11:49"
-  },
-  {
-    "headline": "Serbia votes for president in shadow of factory blasts",
-    "headline_fi": "Serbia votes for president in shadow of factory blasts",
-    "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-27 11:46"
   },
   {
     "headline": "At least 31 police officers injured as anti-government protests continue in Israel",
@@ -203,8 +287,8 @@
     "pub": "2026-12-27 09:17"
   },
   {
-    "headline": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-    "headline_fi": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+    "headline": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+    "headline_fi": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
     "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
     "source": "Euronews",
     "pub": "2026-12-27 09:00"
@@ -231,8 +315,8 @@
     "pub": "2026-12-27 08:07"
   },
   {
-    "headline": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning area",
-    "headline_fi": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning area",
+    "headline": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
+    "headline_fi": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
     "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
     "source": "France 24",
     "pub": "2026-12-27 08:03"
@@ -308,25 +392,11 @@
     "pub": "2026-12-26 23:11"
   },
   {
-    "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-    "headline_fi": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-    "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-    "source": "France 24",
-    "pub": "2026-12-26 23:11"
-  },
-  {
     "headline": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
     "headline_fi": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
     "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
     "source": "Euronews",
     "pub": "2026-12-26 21:36"
-  },
-  {
-    "headline": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-    "headline_fi": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-    "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-    "source": "France 24",
-    "pub": "2026-12-26 21:35"
   },
   {
     "headline": "Nigeria: At least 20 women killed in second Christmas stampede",
@@ -343,13 +413,6 @@
     "pub": "2026-12-26 20:59"
   },
   {
-    "headline": "Israeli strikes on Gaza kill at least 11, including child",
-    "headline_fi": "Israeli strikes on Gaza kill at least 11, including child",
-    "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-    "source": "France 24",
-    "pub": "2026-12-26 20:17"
-  },
-  {
     "headline": "2 women killed in Riyadh as Yemen fighting escalates",
     "headline_fi": "2 women killed in Riyadh as Yemen fighting escalates",
     "link": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
@@ -364,25 +427,11 @@
     "pub": "2026-12-26 19:10"
   },
   {
-    "headline": "Serbia to hold presidential election",
-    "headline_fi": "Serbia to hold presidential election",
-    "link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-    "source": "France 24",
-    "pub": "2026-12-26 19:00"
-  },
-  {
     "headline": "Latest news bulletin | December 26th, 2026 – Evening",
     "headline_fi": "Latest news bulletin | December 26th, 2026 – Evening",
     "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
     "source": "Euronews",
     "pub": "2026-12-26 19:00"
-  },
-  {
-    "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-    "headline_fi": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-    "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-    "source": "France 24",
-    "pub": "2026-12-26 18:58"
   },
   {
     "headline": "Russians snap up new homes built on Ukraine 'graveyard'",
@@ -397,13 +446,6 @@
     "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-26 17:50"
-  },
-  {
-    "headline": "Iraq vows 'iron fist' response as militia threatens US embassy",
-    "headline_fi": "Iraq vows 'iron fist' response as militia threatens US embassy",
-    "link": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-26 17:45"
   },
   {
     "headline": "Estonian fashion designer collaborates with painter to make Venice Biennale collection",
@@ -439,13 +481,6 @@
     "link": "https://www.euronews.com/2026/12/26/500-celtic-iron-bars-found-in-the-danube-hint-at-2200-year-old-shipwreck",
     "source": "Euronews",
     "pub": "2026-12-26 15:51"
-  },
-  {
-    "headline": "North Korea's Kim opens ski resort in tourism drive",
-    "headline_fi": "North Korea's Kim opens ski resort in tourism drive",
-    "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-26 15:47"
   },
   {
     "headline": "Japan agrees in principle to raise US troop-hosting payments by 57%",
@@ -525,53 +560,11 @@
     "pub": "2026-12-26 09:46"
   },
   {
-    "headline": "Passengers drop 'emotional baggage' at Philadelphia airport before embarking on holiday travels",
-    "headline_fi": "Passengers drop 'emotional baggage' at Philadelphia airport before embarking on holiday travels",
-    "link": "https://www.euronews.com/2026/12/26/passengers-drop-emotional-baggage-at-philadelphia-airport-before-embarking-on-holiday-trav",
-    "source": "Euronews",
-    "pub": "2026-12-26 09:00"
-  },
-  {
-    "headline": "Russian missiles target Kyiv after Christmas truce ends",
-    "headline_fi": "Russian missiles target Kyiv after Christmas truce ends",
-    "link": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
-    "source": "Euronews",
-    "pub": "2026-12-26 08:58"
-  },
-  {
-    "headline": "Europe lost the AI race - can quantum be its second chance?",
-    "headline_fi": "Europe lost the AI race - can quantum be its second chance?",
-    "link": "https://www.euronews.com/2026/12/26/europe-lost-the-ai-race-can-quantum-be-its-second-chance",
-    "source": "Euronews",
-    "pub": "2026-12-26 08:45"
-  },
-  {
-    "headline": "Latest news bulletin | December 26th, 2026 – Morning",
-    "headline_fi": "Latest news bulletin | December 26th, 2026 – Morning",
-    "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
-    "source": "Euronews",
-    "pub": "2026-12-26 08:00"
-  },
-  {
-    "headline": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
-    "headline_fi": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
-    "link": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
-    "source": "Euronews",
-    "pub": "2026-12-25 21:36"
-  },
-  {
     "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
     "headline_fi": "Falling birth rates: Russia's controversial anti-abortion drive",
     "link": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-25 20:28"
-  },
-  {
-    "headline": "Berlin swimmers brave icy lake and Sydney shivers through coldest Christmas in years",
-    "headline_fi": "Berlin swimmers brave icy lake and Sydney shivers through coldest Christmas in years",
-    "link": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years",
-    "source": "Euronews",
-    "pub": "2026-12-25 19:25"
   },
   {
     "headline": "Georgia's surrogacy industry is booming, but at what cost?",
@@ -915,13 +908,6 @@
     "link": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-15 11:11"
-  },
-  {
-    "headline": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
-    "headline_fi": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
-    "link": "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-14 19:35"
   },
   {
     "headline": "Why earthlings want new rules to keep companies from cluttering space",
