@@ -1,5 +1,19 @@
 [
   {
+    "headline": "Opponents of Congo President released from 20 year prison sentence",
+    "headline_fi": "Kongon presidentin vastustajat vapautettiin 20 vuoden vankeusrangaistuksesta",
+    "link": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+    "source": "France 24",
+    "pub": "2026-12-30 04:12"
+  },
+  {
+    "headline": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+    "headline_fi": "Venäjän ohjushyökkäys osui Kiovaan tuntia ennen uudenvuoden tulitaukoa",
+    "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+    "source": "France 24",
+    "pub": "2026-12-30 02:59"
+  },
+  {
     "headline": "Trump plans to ban money transfers from the US to Somalia",
     "headline_fi": "Trump aikoo kieltää rahansiirrot Yhdysvalloista Somaliaan",
     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
@@ -36,7 +50,7 @@
   },
   {
     "headline": "Drug trafficker disappears after court error forces release from French prison: reports",
-    "headline_fi": "Huumeiden salakuljettaja katoaa, kun oikeuden virhe pakotti vapautumaan Ranskan vankilasta: raportit",
+    "headline_fi": "Huumeiden salakuljettaja katoaa, kun oikeuden virhe pakotti vapautumaan Ranskan vankilasta: raportoi",
     "link": "https://www.euronews.com/2026/12/29/drug-trafficker-disappears-after-court-error-forced-release-from-french-prison-reports",
     "source": "Euronews",
     "pub": "2026-12-29 22:25"
@@ -92,7 +106,7 @@
   },
   {
     "headline": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-    "headline_fi": "Putin ilmaisee \"vahvan solidaarisuuden\" Kuuballe Yhdysvaltain iskujen jälkeen Havannassa",
+    "headline_fi": "Putin ilmaisee \"lujan solidaarisuuden\" Kuuballe Yhdysvaltain iskujen jälkeen Havannassa",
     "link": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
     "source": "Euronews",
     "pub": "2026-12-29 19:31"
@@ -127,14 +141,14 @@
   },
   {
     "headline": "Latest news bulletin | December 29th, 2026 – Evening",
-    "headline_fi": "Uusin uutistiedote |29. joulukuuta 2026 – ilta",
+    "headline_fi": "Latest news bulletin | December 29th, 2026 – Evening",
     "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening",
     "source": "Euronews",
     "pub": "2026-12-29 19:00"
   },
   {
     "headline": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-    "headline_fi": "REPLAY: YK:n päällikkö kehottaa lopettamaan sotilaalliset toimet Kuubassa Yhdysvaltojen iskujen jälkeen",
+    "headline_fi": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
     "link": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
     "source": "France 24",
     "pub": "2026-12-29 18:48"
@@ -355,13 +369,6 @@
     "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 13:42"
-  },
-  {
-    "headline": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-    "headline_fi": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-    "link": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-    "source": "France 24",
-    "pub": "2026-12-29 13:39"
   },
   {
     "headline": "Latest news bulletin | December 29th, 2026 – Midday",
@@ -1139,26 +1146,5 @@
     "link": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-01 12:41"
-  },
-  {
-    "headline": "Ulay: From art heist to performance art",
-    "headline_fi": "Ulay: From art heist to performance art",
-    "link": "https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 17:57"
-  },
-  {
-    "headline": "Germany's new heavyweight boxing champion wants recognition at home",
-    "headline_fi": "Germany's new heavyweight boxing champion wants recognition at home",
-    "link": "https://www.dw.com/en/germany-s-new-heavyweight-boxing-champion-wants-recognition-at-home/a-80098784?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 17:12"
-  },
-  {
-    "headline": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-    "headline_fi": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-    "link": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 14:35"
   }
 ]
