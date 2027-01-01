@@ -1,5 +1,285 @@
 [
   {
+    "headline": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+    "headline_fi": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+    "link": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+    "source": "Euronews",
+    "pub": "2027-01-01 14:12"
+  },
+  {
+    "headline": "Can Japan break China's grip on rare earths?",
+    "headline_fi": "Can Japan break China's grip on rare earths?",
+    "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 14:00"
+  },
+  {
+    "headline": "Six civilians killed in Ukraine truce",
+    "headline_fi": "Six civilians killed in Ukraine truce",
+    "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+    "source": "France 24",
+    "pub": "2027-01-01 13:44"
+  },
+  {
+    "headline": "14 killed in Israeli strikes on Gaza",
+    "headline_fi": "14 killed in Israeli strikes on Gaza",
+    "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+    "source": "France 24",
+    "pub": "2027-01-01 13:43"
+  },
+  {
+    "headline": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+    "headline_fi": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+    "link": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 13:11"
+  },
+  {
+    "headline": "Latest news bulletin | January 1st, 2027 – Midday",
+    "headline_fi": "Latest news bulletin | January 1st, 2027 – Midday",
+    "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday",
+    "source": "Euronews",
+    "pub": "2027-01-01 13:00"
+  },
+  {
+    "headline": "Global AI boom fuels South Korea's fastest export growth in 53 years",
+    "headline_fi": "Global AI boom fuels South Korea's fastest export growth in 53 years",
+    "link": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years",
+    "source": "Euronews",
+    "pub": "2027-01-01 12:53"
+  },
+  {
+    "headline": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+    "headline_fi": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+    "link": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
+    "source": "Euronews",
+    "pub": "2027-01-01 12:37"
+  },
+  {
+    "headline": "Crans Montana: Swiss bar fire remembered one year on",
+    "headline_fi": "Crans Montana: Swiss bar fire remembered one year on",
+    "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+    "source": "France 24",
+    "pub": "2027-01-01 11:30"
+  },
+  {
+    "headline": "A geopolitical outlook for 2027",
+    "headline_fi": "A geopolitical outlook for 2027",
+    "link": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
+    "source": "France 24",
+    "pub": "2027-01-01 11:29"
+  },
+  {
+    "headline": "Unifil begins final year in Lebanon",
+    "headline_fi": "Unifil begins final year in Lebanon",
+    "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+    "source": "France 24",
+    "pub": "2027-01-01 11:28"
+  },
+  {
+    "headline": "Avalache in Indian Kashmir buries Himalaya village",
+    "headline_fi": "Avalache in Indian Kashmir buries Himalaya village",
+    "link": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+    "source": "France 24",
+    "pub": "2027-01-01 11:28"
+  },
+  {
+    "headline": "The world ushers in 2027 with fireworks and festivities",
+    "headline_fi": "The world ushers in 2027 with fireworks and festivities",
+    "link": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
+    "source": "France 24",
+    "pub": "2027-01-01 11:27"
+  },
+  {
+    "headline": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+    "headline_fi": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+    "link": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+    "source": "Euronews",
+    "pub": "2027-01-01 11:27"
+  },
+  {
+    "headline": "15 injured since ceasefire began on December 30, Kyiv says",
+    "headline_fi": "15 injured since ceasefire began on December 30, Kyiv says",
+    "link": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
+    "source": "France 24",
+    "pub": "2027-01-01 11:26"
+  },
+  {
+    "headline": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+    "headline_fi": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+    "link": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+    "source": "Euronews",
+    "pub": "2027-01-01 11:03"
+  },
+  {
+    "headline": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+    "headline_fi": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+    "link": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop",
+    "source": "Euronews",
+    "pub": "2027-01-01 11:00"
+  },
+  {
+    "headline": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
+    "headline_fi": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
+    "link": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+    "source": "France 24",
+    "pub": "2027-01-01 10:45"
+  },
+  {
+    "headline": "US raises tariffs on Canadian vehicles, auto parts",
+    "headline_fi": "US raises tariffs on Canadian vehicles, auto parts",
+    "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 10:37"
+  },
+  {
+    "headline": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+    "headline_fi": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+    "link": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit",
+    "source": "Euronews",
+    "pub": "2027-01-01 10:30"
+  },
+  {
+    "headline": "January effect: Could gold and copper lead markets higher in 2027?",
+    "headline_fi": "January effect: Could gold and copper lead markets higher in 2027?",
+    "link": "https://www.euronews.com/2027/01/01/january-effect-could-gold-and-copper-lead-markets-higher-in-2027",
+    "source": "Euronews",
+    "pub": "2027-01-01 10:08"
+  },
+  {
+    "headline": "US planning commission approves Trump's DC golf course project despite public opposition",
+    "headline_fi": "US planning commission approves Trump's DC golf course project despite public opposition",
+    "link": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
+    "source": "Euronews",
+    "pub": "2027-01-01 09:13"
+  },
+  {
+    "headline": "New Year traditions in Greece and Cyprus for luck, health and prosperity",
+    "headline_fi": "New Year traditions in Greece and Cyprus for luck, health and prosperity",
+    "link": "https://www.euronews.com/2027/01/01/new-year-traditions-in-greece-and-cyprus-for-luck-health-and-prosperity",
+    "source": "Euronews",
+    "pub": "2027-01-01 08:43"
+  },
+  {
+    "headline": "Russia made almost no advances in Ukraine in 2026, analysis of ISW data shows",
+    "headline_fi": "Russia made almost no advances in Ukraine in 2026, analysis of ISW data shows",
+    "link": "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+    "source": "Euronews",
+    "pub": "2027-01-01 08:38"
+  },
+  {
+    "headline": "France’s 2027 presidential election has the country and Europe on edge",
+    "headline_fi": "France’s 2027 presidential election has the country and Europe on edge",
+    "link": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
+    "source": "France 24",
+    "pub": "2027-01-01 08:29"
+  },
+  {
+    "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+    "headline_fi": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+    "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+    "source": "France 24",
+    "pub": "2027-01-01 08:10"
+  },
+  {
+    "headline": "Trump revives anti-communist Cold War law",
+    "headline_fi": "Trump revives anti-communist Cold War law",
+    "link": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 08:10"
+  },
+  {
+    "headline": "Lower bills and less waste: How to make your New Year’s resolutions more sustainable",
+    "headline_fi": "Lower bills and less waste: How to make your New Year’s resolutions more sustainable",
+    "link": "https://www.euronews.com/2027/01/01/spend-less-eat-healthier-declutter-simple-new-years-resolutions-that-are-also-kind-to-the-",
+    "source": "Euronews",
+    "pub": "2027-01-01 08:02"
+  },
+  {
+    "headline": "Latest news bulletin | January 1st, 2027 – Morning",
+    "headline_fi": "Latest news bulletin | January 1st, 2027 – Morning",
+    "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-morning",
+    "source": "Euronews",
+    "pub": "2027-01-01 08:00"
+  },
+  {
+    "headline": "New year, new me: European health retreats and new wellness hotels for 2027",
+    "headline_fi": "New year, new me: European health retreats and new wellness hotels for 2027",
+    "link": "https://www.euronews.com/2027/01/01/new-year-new-me-european-health-retreats-and-new-wellness-hotels-for-2027",
+    "source": "Euronews",
+    "pub": "2027-01-01 08:00"
+  },
+  {
+    "headline": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+    "headline_fi": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+    "link": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 08:00"
+  },
+  {
+    "headline": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+    "headline_fi": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+    "link": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
+    "source": "Euronews",
+    "pub": "2027-01-01 07:57"
+  },
+  {
+    "headline": "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
+    "headline_fi": "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
+    "link": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+    "source": "Euronews",
+    "pub": "2027-01-01 07:53"
+  },
+  {
+    "headline": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+    "headline_fi": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+    "link": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
+    "source": "Euronews",
+    "pub": "2027-01-01 07:45"
+  },
+  {
+    "headline": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+    "headline_fi": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+    "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+    "source": "France 24",
+    "pub": "2027-01-01 07:44"
+  },
+  {
+    "headline": "Germany's foreign policy bets on Ukraine and new alliances",
+    "headline_fi": "Germany's foreign policy bets on Ukraine and new alliances",
+    "link": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 07:35"
+  },
+  {
+    "headline": "Will 2027 be the year that investors move back to bonds?",
+    "headline_fi": "Will 2027 be the year that investors move back to bonds?",
+    "link": "https://www.euronews.com/2027/01/01/will-2027-be-the-year-that-investors-move-back-to-bonds",
+    "source": "Euronews",
+    "pub": "2027-01-01 07:20"
+  },
+  {
+    "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+    "headline_fi": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+    "link": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+    "source": "France 24",
+    "pub": "2027-01-01 05:16"
+  },
+  {
+    "headline": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
+    "headline_fi": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
+    "link": "https://www.euronews.com/video/2027/01/01/berlin-paris-and-london-welcome-2027-with-fireworks-and-street-parties",
+    "source": "Euronews",
+    "pub": "2027-01-01 03:38"
+  },
+  {
+    "headline": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+    "headline_fi": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+    "link": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california",
+    "source": "France 24",
+    "pub": "2027-01-01 00:02"
+  },
+  {
     "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
     "headline_fi": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
     "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
@@ -119,41 +399,6 @@
     "pub": "2026-12-31 16:59"
   },
   {
-    "headline": "US intelligence contradicts Trump's justification for Cuba strikes",
-    "headline_fi": "US intelligence contradicts Trump's justification for Cuba strikes",
-    "link": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
-    "source": "France 24",
-    "pub": "2026-12-31 16:52"
-  },
-  {
-    "headline": "Puppy love: The dogs who made headlines in 2026",
-    "headline_fi": "Puppy love: The dogs who made headlines in 2026",
-    "link": "https://www.france24.com/en/video/20261231-puppy-love-the-dogs-who-made-headlines-in-2026",
-    "source": "France 24",
-    "pub": "2026-12-31 16:52"
-  },
-  {
-    "headline": "Cuba strikes: Trump's military action faces backlash at home",
-    "headline_fi": "Cuba strikes: Trump's military action faces backlash at home",
-    "link": "https://www.france24.com/en/video/20261231-cuba-strikes-trump-s-military-action-faces-backlash-at-home",
-    "source": "France 24",
-    "pub": "2026-12-31 16:51"
-  },
-  {
-    "headline": "UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years",
-    "headline_fi": "UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years",
-    "link": "https://www.france24.com/en/video/20261231-un-mandate-in-lebanon-ends-peacekeeing-forces-to-withdraw-after-nearly-50-years",
-    "source": "France 24",
-    "pub": "2026-12-31 16:50"
-  },
-  {
-    "headline": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
-    "headline_fi": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
-    "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
-    "source": "France 24",
-    "pub": "2026-12-31 16:47"
-  },
-  {
     "headline": "The world celebrates Beethoven's bicentennial",
     "headline_fi": "The world celebrates Beethoven's bicentennial",
     "link": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf",
@@ -166,20 +411,6 @@
     "link": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-31 16:45"
-  },
-  {
-    "headline": "Women and the far right: A political backlash against feminism?",
-    "headline_fi": "Women and the far right: A political backlash against feminism?",
-    "link": "https://www.france24.com/en/tv-shows/the-51/20261231-women-and-the-far-right-a-political-backlash-against-feminism",
-    "source": "France 24",
-    "pub": "2026-12-31 16:02"
-  },
-  {
-    "headline": "Trump signs bill banning Chinese car sales in US for 15 years",
-    "headline_fi": "Trump signs bill banning Chinese car sales in US for 15 years",
-    "link": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
-    "source": "France 24",
-    "pub": "2026-12-31 15:48"
   },
   {
     "headline": "Hungary: Man shoots dead 9-year-old Roma girl",
@@ -203,13 +434,6 @@
     "pub": "2026-12-31 15:05"
   },
   {
-    "headline": "The world ushers in 2027 with fireworks and festivities",
-    "headline_fi": "The world ushers in 2027 with fireworks and festivities",
-    "link": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
-    "source": "France 24",
-    "pub": "2026-12-31 14:58"
-  },
-  {
     "headline": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
     "headline_fi": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
     "link": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
@@ -224,32 +448,11 @@
     "pub": "2026-12-31 14:40"
   },
   {
-    "headline": "US strikes on Cuba: Trump sets his sights on regime change",
-    "headline_fi": "US strikes on Cuba: Trump sets his sights on regime change",
-    "link": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
-    "source": "France 24",
-    "pub": "2026-12-31 14:30"
-  },
-  {
-    "headline": "'I escaped': Americans arrive in Miami on charter flights from Cuba",
-    "headline_fi": "'I escaped': Americans arrive in Miami on charter flights from Cuba",
-    "link": "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba",
-    "source": "France 24",
-    "pub": "2026-12-31 14:29"
-  },
-  {
     "headline": "Russia, Ukraine exchange 350 POWs each in latest swap",
     "headline_fi": "Russia, Ukraine exchange 350 POWs each in latest swap",
     "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-31 14:27"
-  },
-  {
-    "headline": "The videos and stories that made us smile in 2026",
-    "headline_fi": "The videos and stories that made us smile in 2026",
-    "link": "https://www.france24.com/en/video/20261231-the-videos-and-stories-that-made-us-smile-in-2026",
-    "source": "France 24",
-    "pub": "2026-12-31 14:26"
   },
   {
     "headline": "Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026",
@@ -294,25 +497,11 @@
     "pub": "2026-12-31 13:15"
   },
   {
-    "headline": "Latest news bulletin | December 31st, 2026 – Midday",
-    "headline_fi": "Latest news bulletin | December 31st, 2026 – Midday",
-    "link": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-midday",
-    "source": "Euronews",
-    "pub": "2026-12-31 13:00"
-  },
-  {
-    "headline": "Germany news: Revelers and police out in force for NYE celebrations",
-    "headline_fi": "Germany news: Revelers and police out in force for NYE celebrations",
-    "link": "https://www.dw.com/en/germany-news-revelers-and-police-out-in-force-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-rdf",
+    "headline": "Germany news: Revelers welcome the new year",
+    "headline_fi": "Germany news: Revelers welcome the new year",
+    "link": "https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-31 12:48"
-  },
-  {
-    "headline": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
-    "headline_fi": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
-    "link": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
-    "source": "Euronews",
-    "pub": "2026-12-31 12:30"
   },
   {
     "headline": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
@@ -322,20 +511,6 @@
     "pub": "2026-12-31 12:23"
   },
   {
-    "headline": "Portugal’s bottle return scheme has boosted recycling by 56% and saved the country €14m",
-    "headline_fi": "Portugal’s bottle return scheme has boosted recycling by 56% and saved the country €14m",
-    "link": "https://www.euronews.com/2026/12/31/portugals-bottle-return-scheme-has-boosted-recycling-by-56-and-saved-the-country-14m",
-    "source": "Euronews",
-    "pub": "2026-12-31 12:18"
-  },
-  {
-    "headline": "Lavrov wants NATO back to 1997 borders, Sikorski suggests return to Budapest memorandum",
-    "headline_fi": "Lavrov wants NATO back to 1997 borders, Sikorski suggests return to Budapest memorandum",
-    "link": "https://www.euronews.com/2026/12/31/lavrov-wants-nato-back-to-1997-borders-sikorski-suggests-return-to-budapest-memorandum",
-    "source": "Euronews",
-    "pub": "2026-12-31 11:57"
-  },
-  {
     "headline": "Ban on Czech beer? Government looks to restrict alcohol sales",
     "headline_fi": "Ban on Czech beer? Government looks to restrict alcohol sales",
     "link": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-all-1573-rdf",
@@ -343,158 +518,11 @@
     "pub": "2026-12-31 11:48"
   },
   {
-    "headline": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
-    "headline_fi": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
-    "link": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
-    "source": "Euronews",
-    "pub": "2026-12-31 11:38"
-  },
-  {
-    "headline": "Glitter is finding its way into coral reefs. Could a plant-based alternative stop the pollution?",
-    "headline_fi": "Glitter is finding its way into coral reefs. Could a plant-based alternative stop the pollution?",
-    "link": "https://www.euronews.com/2026/12/31/your-party-glitter-could-end-up-in-the-ocean-is-this-plant-based-alternative-the-solution",
-    "source": "Euronews",
-    "pub": "2026-12-31 11:30"
-  },
-  {
-    "headline": "Anthropic blocks attempted cyberattack following Google AI code theft",
-    "headline_fi": "Anthropic blocks attempted cyberattack following Google AI code theft",
-    "link": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
-    "source": "Euronews",
-    "pub": "2026-12-31 10:58"
-  },
-  {
-    "headline": "Oil prices jump more than 5% as crude heads for biggest annual gain in five years",
-    "headline_fi": "Oil prices jump more than 5% as crude heads for biggest annual gain in five years",
-    "link": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
-    "source": "Euronews",
-    "pub": "2026-12-31 10:41"
-  },
-  {
-    "headline": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
-    "headline_fi": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
-    "link": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-    "source": "Euronews",
-    "pub": "2026-12-31 10:37"
-  },
-  {
-    "headline": "US: Trump signs bill banning Chinese cars until 2042",
-    "headline_fi": "US: Trump signs bill banning Chinese cars until 2042",
-    "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 10:22"
-  },
-  {
-    "headline": "New Year's Eve live: World ushers in 2027",
-    "headline_fi": "New Year's Eve live: World ushers in 2027",
-    "link": "https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 09:40"
-  },
-  {
-    "headline": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
-    "headline_fi": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
-    "link": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
-    "source": "Euronews",
-    "pub": "2026-12-31 09:02"
-  },
-  {
-    "headline": "Survivors and bereaved brace for first anniversary of Swiss bar fire that killed 41",
-    "headline_fi": "Survivors and bereaved brace for first anniversary of Swiss bar fire that killed 41",
-    "link": "https://www.euronews.com/2026/12/31/survivors-and-bereaved-brace-for-first-anniversary-of-swiss-bar-fire-that-killed-41",
-    "source": "Euronews",
-    "pub": "2026-12-31 08:44"
-  },
-  {
-    "headline": "Study: stiffening cancer cells via potassium channels helps immune system curb tumour spread",
-    "headline_fi": "Study: stiffening cancer cells via potassium channels helps immune system curb tumour spread",
-    "link": "https://www.euronews.com/2026/12/31/study-stiffening-cancer-cells-via-potassium-channels-helps-immune-system-curb-tumour-sprea",
-    "source": "Euronews",
-    "pub": "2026-12-31 08:07"
-  },
-  {
-    "headline": "Five trade battles that will define EU-US relations in 2027",
-    "headline_fi": "Five trade battles that will define EU-US relations in 2027",
-    "link": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
-    "source": "Euronews",
-    "pub": "2026-12-31 08:02"
-  },
-  {
-    "headline": "Sponge cities and river-powered cooling: How 5 European cities adapted to climate change in 2026",
-    "headline_fi": "Sponge cities and river-powered cooling: How 5 European cities adapted to climate change in 2026",
-    "link": "https://www.euronews.com/2026/12/31/sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change-in",
-    "source": "Euronews",
-    "pub": "2026-12-31 08:02"
-  },
-  {
-    "headline": "Latest news bulletin | December 31st, 2026 – Morning",
-    "headline_fi": "Latest news bulletin | December 31st, 2026 – Morning",
-    "link": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-morning",
-    "source": "Euronews",
-    "pub": "2026-12-31 08:00"
-  },
-  {
     "headline": "Germany 2027: A fateful year for Chancellor Merz?",
     "headline_fi": "Germany 2027: A fateful year for Chancellor Merz?",
     "link": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-31 07:52"
-  },
-  {
-    "headline": "AI, rate hikes and France's presidential race: The big themes shaping markets in 2027",
-    "headline_fi": "AI, rate hikes and France's presidential race: The big themes shaping markets in 2027",
-    "link": "https://www.euronews.com/2026/12/31/ai-rate-hikes-and-frances-presidential-race-the-big-themes-shaping-markets-in-2027",
-    "source": "Euronews",
-    "pub": "2026-12-31 07:18"
-  },
-  {
-    "headline": "Hezbollah supporters block Beirut roads with burning tyres",
-    "headline_fi": "Hezbollah supporters block Beirut roads with burning tyres",
-    "link": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
-    "source": "Euronews",
-    "pub": "2026-12-31 07:15"
-  },
-  {
-    "headline": "Leverkusen building collapse: crews clear debris after eight killed",
-    "headline_fi": "Leverkusen building collapse: crews clear debris after eight killed",
-    "link": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
-    "source": "Euronews",
-    "pub": "2026-12-31 01:14"
-  },
-  {
-    "headline": "Powerful winter storm unleashes floods across northern California",
-    "headline_fi": "Powerful winter storm unleashes floods across northern California",
-    "link": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
-    "source": "Euronews",
-    "pub": "2026-12-31 00:12"
-  },
-  {
-    "headline": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
-    "headline_fi": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
-    "link": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
-    "source": "Euronews",
-    "pub": "2026-12-30 23:47"
-  },
-  {
-    "headline": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
-    "headline_fi": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
-    "link": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
-    "source": "Euronews",
-    "pub": "2026-12-30 22:43"
-  },
-  {
-    "headline": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
-    "headline_fi": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
-    "link": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year",
-    "source": "Euronews",
-    "pub": "2026-12-30 20:30"
-  },
-  {
-    "headline": "Man charged with murder over Leverkusen building collapse",
-    "headline_fi": "Man charged with murder over Leverkusen building collapse",
-    "link": "https://www.dw.com/en/man-charged-with-murder-over-leverkusen-building-collapse/a-79708217?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-30 09:18"
   },
   {
     "headline": "After sweeping victories, Serbia's Student List must now get to work",
@@ -859,13 +887,6 @@
     "link": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-16 09:08"
-  },
-  {
-    "headline": "AfD control of eastern state tests postwar consensus in Germany",
-    "headline_fi": "AfD control of eastern state tests postwar consensus in Germany",
-    "link": "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-16 00:06"
   },
   {
     "headline": "EU sanctions bar Russia's flag and anthem at sports events",
