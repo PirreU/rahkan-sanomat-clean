@@ -1,5 +1,47 @@
 [
   {
+    "headline": "US, Israel launch new strikes on Iran",
+    "headline_fi": "US, Israel launch new strikes on Iran",
+    "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-02 01:52"
+  },
+  {
+    "headline": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+    "headline_fi": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+    "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+    "source": "Euronews",
+    "pub": "2027-01-02 01:43"
+  },
+  {
+    "headline": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+    "headline_fi": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+    "link": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-02 00:46"
+  },
+  {
+    "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "headline_fi": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+    "source": "France 24",
+    "pub": "2027-01-01 23:59"
+  },
+  {
+    "headline": "DR Congo and rebel alliance agree to month-long ceasefire",
+    "headline_fi": "DR Congo and rebel alliance agree to month-long ceasefire",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+    "source": "France 24",
+    "pub": "2027-01-01 23:31"
+  },
+  {
+    "headline": "Cuba marks revolution anniversary amid questions over US strikes",
+    "headline_fi": "Cuba marks revolution anniversary amid questions over US strikes",
+    "link": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 22:48"
+  },
+  {
     "headline": "Storm Eric disrupts New Year travel, cuts power across France",
     "headline_fi": "Storm Eric disrupts New Year travel, cuts power across France",
     "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
@@ -336,13 +378,6 @@
     "pub": "2027-01-01 08:29"
   },
   {
-    "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-    "headline_fi": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-    "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-    "source": "France 24",
-    "pub": "2027-01-01 08:10"
-  },
-  {
     "headline": "Trump revives anti-communist Cold War law",
     "headline_fi": "Trump revives anti-communist Cold War law",
     "link": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
@@ -406,13 +441,6 @@
     "pub": "2027-01-01 07:45"
   },
   {
-    "headline": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-    "headline_fi": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-    "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
-    "source": "France 24",
-    "pub": "2027-01-01 07:44"
-  },
-  {
     "headline": "Germany's foreign policy bets on Ukraine and new alliances",
     "headline_fi": "Germany's foreign policy bets on Ukraine and new alliances",
     "link": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
@@ -469,20 +497,6 @@
     "pub": "2026-12-31 18:56"
   },
   {
-    "headline": "US: Trump signs aviation safety bill after deadly midair collision",
-    "headline_fi": "US: Trump signs aviation safety bill after deadly midair collision",
-    "link": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 18:18"
-  },
-  {
-    "headline": "After US airstrikes, an uneasy calm in Havana",
-    "headline_fi": "After US airstrikes, an uneasy calm in Havana",
-    "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 17:46"
-  },
-  {
     "headline": "Build back better: The award-winning designs in Europe redefining architecture",
     "headline_fi": "Build back better: The award-winning designs in Europe redefining architecture",
     "link": "https://www.euronews.com/2026/12/31/build-back-better-the-award-winning-designs-in-europe-redefining-architecture",
@@ -502,13 +516,6 @@
     "link": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-31 16:45"
-  },
-  {
-    "headline": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
-    "headline_fi": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
-    "link": "https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show",
-    "source": "Euronews",
-    "pub": "2026-12-31 16:00"
   },
   {
     "headline": "Ban on Czech beer? Government looks to restrict alcohol sales",
@@ -992,54 +999,5 @@
     "link": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-04 14:43"
-  },
-  {
-    "headline": "African leaders push to end reliance on outside money",
-    "headline_fi": "African leaders push to end reliance on outside money",
-    "link": "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-03 18:08"
-  },
-  {
-    "headline": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-    "headline_fi": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-    "link": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-03 15:45"
-  },
-  {
-    "headline": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
-    "headline_fi": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
-    "link": "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-03 15:15"
-  },
-  {
-    "headline": "Gündogan, Götze and Özil lead push for player voice at FIFA",
-    "headline_fi": "Gündogan, Götze and Özil lead push for player voice at FIFA",
-    "link": "https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-03 13:54"
-  },
-  {
-    "headline": "Stressed? Depressed? Watching a puppy live stream could help",
-    "headline_fi": "Stressed? Depressed? Watching a puppy live stream could help",
-    "link": "https://www.dw.com/en/stressed-depressed-watching-a-puppy-live-stream-could-help/a-80120376?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-03 12:52"
-  },
-  {
-    "headline": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-    "headline_fi": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-    "link": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-03 12:49"
-  },
-  {
-    "headline": "Women's Bundesliga struggles ahead of World Cup",
-    "headline_fi": "Women's Bundesliga struggles ahead of World Cup",
-    "link": "https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-03 10:08"
   }
 ]
